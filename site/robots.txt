@@ -1,0 +1,27 @@
+# Dra. Clarissa Caramez — Dermatologista
+User-agent: *
+Allow: /
+
+# Buscadores e assistentes de IA: acesso liberado ao conteúdo público
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://www.draclarissacaramez.com/sitemap.xml
