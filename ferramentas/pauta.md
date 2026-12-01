@@ -1,48 +1,52 @@
 # Pauta do blog — Dra. Clarissa Caramez
 
-Regra: 3 posts por semana (segunda, quarta e sexta). Escolher o primeiro tema da lista que ainda NÃO tem post em posts.json (comparar pelo assunto, não só pelo título). Alternar categorias: não repetir a mesma categoria em posts seguidos. Quando a lista acabar, criar novos temas no mesmo estilo e acrescentá-los aqui.
-
-Público: moradores de São José dos Campos, Taubaté, Jacareí, Caçapava, Pindamonhangaba e todo o Vale do Paraíba (busca "dermatologista em São José dos Campos" e similares), e também Rio de Janeiro (Barra da Tijuca).
+## Estratégia (ler antes de escolher o tema)
+- **Público:** essencialmente MULHERES, principalmente de 30 a 55 anos (fases: rotina corrida, gestação/pós-parto, perimenopausa e menopausa). Escreva para elas; homens e crianças aparecem só quando o tema pedir.
+- **Regiões-alvo (citar com naturalidade, alternando):**
+  - São José dos Campos e até ~100 km: Jacareí, Taubaté, Caçapava, Pindamonhangaba, Tremembé, Guaratinguetá, Campos do Jordão, Santa Branca, Paraibuna, Caraguatatuba, Ubatuba, São Sebastião, Ilhabela, Mogi das Cruzes — "Vale do Paraíba" e "Litoral Norte".
+  - Barra da Tijuca e até ~50 km: Recreio, Jacarepaguá, Itanhangá, São Conrado, Zona Oeste, Zona Sul, Niterói.
+- **Critério de escolha:** priorize o que as mulheres mais pesquisam no Google sobre pele, cabelo e envelhecimento (perguntas como "o que é", "funciona?", "faz mal?", "quanto tempo dura", "quem pode aplicar", "quando procurar dermatologista") e respeite a época do ano (dez–mar: sol, praia, verão, melasma, Carnaval; abr–jun: pós-verão, manchas, queda de cabelo sazonal; jun–ago: inverno seco do Vale, pele que coça, frio de Campos do Jordão; set–nov: primavera, preparo para o verão, Dezembro Laranja).
+- **Formato do título:** pergunta ou promessa clara, com a palavra que a mulher digitaria no Google (ex.: "Melasma tem cura? O que funciona de verdade").
+- Ética CFM: informação, nunca promessa; procedimentos estéticos sempre explicados de forma neutra e com "avaliação individual".
 
 ## Já publicados
 - Pintas: quando se preocupar? A regra do ABCDE e o Dezembro Laranja
 - Sol no Vale do Paraíba: como proteger a pele no dia a dia
 - Quando procurar um dermatologista? 8 sinais
 
-## Próximos temas (em ordem)
-1. Acne adulta em mulheres: por que aparece depois dos 25 e como tratar — Acne
-2. Melasma: por que as manchas voltam e como controlar com segurança — Manchas
-3. Queda de cabelo: quando é normal e quando procurar a dermatologista — Cabelos
-4. Câncer de pele: os tipos mais comuns e como reconhecer cada um — Câncer de pele
-5. Dermatite atópica em crianças: cuidados diários e quando tratar — Pele da criança
-6. Rosácea: o que piora a vermelhidão no rosto — Saúde da pele
-7. Pele no verão do Vale do Paraíba: calor, suor e oleosidade — Prevenção
-8. Psoríase: muito além da pele — Doenças da pele
-9. Micoses de unha e de pele: por que voltam — Unhas
-10. Envelhecer bem: o que realmente faz diferença na pele depois dos 40 — Envelhecer bem
-11. Skincare básico em 3 passos: menos produtos, mais resultado — Cuidados diários
-12. Manchas nas mãos e no colo: prevenção e tratamento — Manchas
-13. Pele na menopausa: o que muda e como cuidar — Pele da mulher
-14. Pele na gestação: o que pode e o que evitar (sempre com orientação médica) — Pele da mulher
-15. Verrugas: causas, contágio e tratamento — Doenças da pele
-16. Ceratose actínica: a lesão do sol que merece atenção — Câncer de pele
-17. Alopecia areata: quando o cabelo cai em placas — Cabelos
-18. Urticária: por que surgem as placas que coçam — Doenças da pele
-19. Vitiligo: informação sem preconceito — Doenças da pele
-20. Pele oleosa x pele seca: como identificar a sua — Cuidados diários
-21. Olheiras: tipos e o que pode ajudar — Envelhecer bem
-22. Unha encravada: cuidados e quando procurar ajuda — Unhas
-23. Caspa e dermatite seborreica — Cabelos
-24. Leitura facial: o que o seu rosto comunica (Método Essência®) — Análise facial
-25. Os terços da face e o ponto de maior expressão do rosto — Análise facial
-26. Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar — Envelhecer bem
-27. Protetor solar para pele oleosa e acneica — Prevenção
-28. Herpes labial: gatilhos e prevenção — Doenças da pele
-29. Pele de quem pratica esporte ao ar livre no Vale (corrida, ciclismo, trilhas) — Prevenção
-30. Inverno seco em São José dos Campos: a pele que repuxa e coça — Cuidados diários
-31. Estrias: o que a ciência mostra — Saúde da pele
-32. Cicatrizes de acne: opções de tratamento — Acne
+## Próximos temas (em ordem — ajuste à estação do ano)
+1. Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas
+2. Queda de cabelo feminina: quando é normal e quando procurar a dermatologista — Cabelos
+3. Botox: para que serve, quanto tempo dura e quem pode aplicar — Estética
+4. Acne adulta em mulheres: por que aparece depois dos 25 — Acne
+5. Pele na menopausa: o que muda e como cuidar — Pele da mulher
+6. Protetor solar para praia: Litoral Norte e praias da Barra sem manchas — Prevenção
+7. Bioestimulador de colágeno: o que é e para quem é indicado — Estética
+8. Flacidez no rosto: o que dá para fazer sem cirurgia — Envelhecer bem
+9. Rosácea: o rosto vermelho que piora no calor — Saúde da pele
+10. Queda de cabelo no pós-parto: é normal? — Pele da mulher
+11. Preenchimento com ácido hialurônico: resultado natural é possível? — Estética
+12. Olheiras: tipos e o que pode ajudar — Envelhecer bem
+13. Skincare em 3 passos: a rotina mínima que funciona — Cuidados diários
+14. Manchas nas mãos e no colo depois dos 40 — Manchas
+15. Estrias: o que a ciência mostra sobre tratamento — Saúde da pele
+16. Pele na gestação: cuidados seguros e o que evitar — Pele da mulher
+17. Cicatrizes de acne: opções de tratamento — Acne
+18. Unhas fracas e quebradiças: causas e cuidados — Unhas
+19. Dermatite e pele que coça no inverno seco do Vale — Cuidados diários
+20. Câncer de pele: os tipos mais comuns e como reconhecer — Câncer de pele
+21. Ultrassom microfocado: como funciona para flacidez — Estética
+22. Leitura facial: o que o seu rosto comunica (Método Essência®) — Análise facial
+23. Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar — Envelhecer bem
+24. Skinbooster: hidratação profunda da pele, para quem é indicado — Estética
+25. Pele oleosa no calor: como controlar sem agredir — Cuidados diários
+26. Cabelos e hormônios: tireoide, anticoncepcional e menopausa — Cabelos
+27. Micose de unha: por que volta e como tratar — Unhas
+28. Ceratose actínica: a lesão do sol que merece atenção — Câncer de pele
+29. Os terços da face e o seu ponto de maior expressão — Análise facial
+30. Psoríase: muito além da pele — Doenças da pele
+31. Urticária: por que surgem as placas que coçam — Doenças da pele
+32. Pele sensível: como montar uma rotina sem irritação — Cuidados diários
 33. Check-up anual da pele: como é e por que fazer — Prevenção
-34. Pele sensível: como montar uma rotina sem irritação — Cuidados diários
-35. Cabelos e hormônios: tireoide, pós-parto e menopausa — Cabelos
-36. Por que escolher um dermatologista com RQE — Saúde da pele
+34. Vitiligo: informação sem preconceito — Doenças da pele
+35. Por que escolher uma dermatologista com RQE — Saúde da pele
