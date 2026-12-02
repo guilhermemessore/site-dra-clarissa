@@ -13,9 +13,10 @@
 - Pintas: quando se preocupar? A regra do ABCDE e o Dezembro Laranja
 - Sol no Vale do Paraíba: como proteger a pele no dia a dia
 - Quando procurar um dermatologista? 8 sinais
+- Melasma tem cura? O que realmente ajuda a controlar as manchas no verão (publicado em 2026-12-02)
 
 ## Próximos temas (em ordem — ajuste à estação do ano)
-1. Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas
+1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
 2. Queda de cabelo feminina: quando é normal e quando procurar a dermatologista — Cabelos
 3. Botox: para que serve, quanto tempo dura e quem pode aplicar — Estética
 4. Acne adulta em mulheres: por que aparece depois dos 25 — Acne
