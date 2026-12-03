@@ -108,6 +108,46 @@ def data_br(d):
     return f"{dd} de {MESES[m-1]} de {y}"
 
 
+W_RODAPE='https://wa.me/5521971431271?text=Ol%C3%A1%2C%20Dra.%20Clarissa%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.'
+def footer(prefix, ano='2026'):
+    eb='font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#D49A72;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid #6E5448'
+    col='display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.6'
+    return f'''<footer id="contato" style="background:#4E3A31;color:#F4E8E0;padding:0;font-size:15px">
+<div style="max-width:1200px;margin:0 auto;padding:72px 32px 0">
+<div style="display:flex;align-items:center;gap:20px;padding-bottom:48px">
+<img src="{prefix}img/logo-c.png" alt="Logo Dra. Clarissa Caramez" width="64" height="64" style="width:64px;height:64px;border-radius:50%;flex-shrink:0">
+<div style="display:flex;flex-direction:column;gap:4px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:32px;line-height:1.1;color:#FAF2EA">Clarissa Caramez</span>
+<span style="font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#D49A72">Dermatologia</span>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px 56px">
+<div style="{col}">
+<span style="{eb}">Responsável técnica</span>
+<span>Dra. Clarissa Caramez</span>
+<span>CRM-RJ 5281757-0 · RQE 21480</span>
+<span>Membro Titular da Sociedade Brasileira de Dermatologia</span>
+</div>
+<div style="{col}">
+<span style="{eb}">Rio de Janeiro</span>
+<span>Clínica Anima · LEAD Américas</span>
+<span>Av. das Américas, 2480, Bl. 3, sala 244</span>
+<span>Barra da Tijuca</span>
+<a href="{W_RODAPE}" style="color:#F4E8E0">(21) 97143-1271</a>
+</div>
+<div style="{col}">
+<span style="{eb}">São José dos Campos</span>
+<span>Em breve</span>
+<span>A partir de fevereiro de 2027</span>
+</div>
+</div>
+</div>
+<div style="max-width:1136px;margin:56px auto 0;padding:24px 0 40px;width:calc(100% - 64px);border-top:1px solid #6E5448;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:#DCC8BA">
+<span>© {ano} Dra. Clarissa Caramez. Todos os direitos reservados.</span>
+<span style="display:flex;flex-wrap:wrap;gap:24px"><a href="https://www.instagram.com/dra.clarissacaramez/" style="color:#DCC8BA">Instagram @dra.clarissacaramez</a><a href="{prefix}politica-de-privacidade.html" style="color:#DCC8BA">Política de privacidade</a></span>
+</div>
+</footer>'''
+
 def topo(prefix):
     return f'''<header class="top"><div class="wrap">
 <a class="logo" href="{prefix}index.html" style="flex-direction:row;align-items:center;gap:12px"><img src="{prefix}img/logo-c.png" alt="" width="46" height="46" style="border-radius:50%"><span style="display:flex;flex-direction:column"><b>Clarissa Caramez</b><small style="letter-spacing:2px">Dermatologista Especialista pela SBD</small></span></a>
@@ -116,6 +156,8 @@ def topo(prefix):
 
 
 def rodape(prefix):
+    ano = str(__import__('datetime').date.today().year)
+    RODAPE_HTML = footer(prefix, ano)
     ano = datetime.date.today().year
     return f'''<section class="cta"><div class="wrap">
 <span class="eyebrow">Rio de Janeiro · São José dos Campos a partir de fev/2027</span>
@@ -123,11 +165,7 @@ def rodape(prefix):
 {SELO}
 <a class="btn" href="{WHATS}">Agendar pelo WhatsApp</a>
 </div></section>
-<footer><div class="wrap">
-<div><img src="{prefix}img/logo-c.png" alt="" width="56" height="56" style="border-radius:50%;margin-bottom:8px"><br><strong style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500">Dra. Clarissa Caramez</strong><br>Médica Dermatologista · CRM-RJ 5281757-0 · RQE 21480<br>Membro Titular da Sociedade Brasileira de Dermatologia</div>
-<div>Rio de Janeiro: Clínica Anima · Av. das Américas, 2480, Bl. 3, sala 244 · Barra da Tijuca<br>São José dos Campos: a partir de fevereiro de 2027<br><a href="https://www.instagram.com/dra.clarissacaramez/">Instagram @dra.clarissacaramez</a></div>
-<div>© {ano} Dra. Clarissa Caramez</div>
-</div></footer>{ZAP}'''
+{RODAPE_HTML}{ZAP}'''
 
 
 def head(titulo, descricao, url, imagem, extra_ld, prefix, tipo="article"):
