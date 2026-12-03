@@ -93,7 +93,7 @@ FONTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel=
 SELO = ('<span class="selo"><strong>Especialista em Dermatologia · RQE 21480</strong>'
         '<span>·</span><span>Membro Titular da SBD</span></span>')
 
-ZAP = (f'<a class="zap" href="{WHATS}" aria-label="Falar com a Dra. Clarissa no WhatsApp">'
+ZAP = (f'<a class="zap" href="{WHATS}" aria-label="Falar com a Dra. Clarissa no WhatsApp" target="_blank" rel="noopener">'
        '<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F8F0EA" stroke-width="1.6">'
        '<path d="M4 20l1.3-3.8A8 8 0 1 1 8 19.2z"></path>'
        '<path d="M9 9.5c.3 1.8 1.7 3.6 3.6 4.4l1.2-1.1 1.7.8-.3 1.6c-3 .3-6.6-3-6.9-6l1.5-.4.8 1.6z"></path></svg></a>')
@@ -133,7 +133,7 @@ def footer(prefix, ano='2026'):
 <span>Clínica Anima · LEAD Américas</span>
 <span>Av. das Américas, 2480, Bl. 3, sala 244</span>
 <span>Barra da Tijuca</span>
-<a href="{W_RODAPE}" style="color:#F4E8E0">(21) 97143-1271</a>
+<a href="{W_RODAPE}" style="color:#F4E8E0" target="_blank" rel="noopener">(21) 97143-1271</a>
 </div>
 <div style="{col}">
 <span style="{eb}">São José dos Campos</span>
@@ -144,7 +144,7 @@ def footer(prefix, ano='2026'):
 </div>
 <div style="max-width:1136px;margin:56px auto 0;padding:24px 0 40px;width:calc(100% - 64px);border-top:1px solid #6E5448;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:#DCC8BA">
 <span>© {ano} Dra. Clarissa Caramez. Todos os direitos reservados.</span>
-<span style="display:flex;flex-wrap:wrap;gap:24px"><a href="https://www.instagram.com/dra.clarissacaramez/" style="color:#DCC8BA">Instagram @dra.clarissacaramez</a><a href="{prefix}politica-de-privacidade.html" style="color:#DCC8BA">Política de privacidade</a></span>
+<span style="display:flex;flex-wrap:wrap;gap:24px"><a href="https://www.instagram.com/dra.clarissacaramez/" style="color:#DCC8BA" target="_blank" rel="noopener">Instagram @dra.clarissacaramez</a><a href="{prefix}politica-de-privacidade.html" style="color:#DCC8BA">Política de privacidade</a></span>
 </div>
 </footer>'''
 
@@ -163,7 +163,7 @@ def rodape(prefix):
 <span class="eyebrow">Rio de Janeiro · São José dos Campos a partir de fev/2027</span>
 <h2>Sua pele merece o olhar de uma especialista</h2>
 {SELO}
-<a class="btn" href="{WHATS}">Agendar pelo WhatsApp</a>
+<a class="btn" href="{WHATS}" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
 </div></section>
 {RODAPE_HTML}{ZAP}'''
 
