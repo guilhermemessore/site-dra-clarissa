@@ -229,7 +229,7 @@ def pagina_post(p, todos):
 <aside class="autora">
 <img src="../img/clarissa-retrato.jpg" alt="Dra. Clarissa Caramez" loading="lazy">
 <div><span class="tag">Quem escreve</span><h3>Dra. Clarissa Caramez</h3>
-<p><strong>Médica dermatologista com título de especialista (RQE 21480)</strong> e <strong>Membro Titular da Sociedade Brasileira de Dermatologia (SBD)</strong>. CRM-RJ 5281757-0. Há 15 anos cuida da saúde da pele, dos cabelos e das unhas — da prevenção do câncer de pele à estética com naturalidade.</p></div>
+<p><strong>Médica dermatologista com título de especialista (RQE 21480)</strong> e <strong>Membro Titular da Sociedade Brasileira de Dermatologia (SBD)</strong>. CRM-RJ 5281757-0. Há mais de 15 anos cuida da saúde da pele, dos cabelos e das unhas — da prevenção do câncer de pele à estética com naturalidade.</p></div>
 </aside>
 <p class="aviso">Conteúdo informativo, escrito por médica dermatologista. Não substitui a consulta: cada pele precisa de avaliação individual.</p>
 </article></main>{rel}''' + rodape("../") + "</body></html>\n"
