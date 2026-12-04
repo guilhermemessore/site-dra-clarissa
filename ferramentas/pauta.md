@@ -9,6 +9,7 @@
 - **Regra local (SEO):** pelo menos 1 em cada 3 posts tem gancho regional — nome da cidade/região no título ou no 1º parágrafo e um trecho com a realidade local (clima, praia, frio, eventos). Os temas marcados com 📍 abaixo cumprem essa regra; mantenha a alternância ao publicar. Nos demais posts, cite a região de forma natural (1–2 vezes), sem forçar.
 - **Formato do título:** pergunta ou promessa clara, com a palavra que a mulher digitaria no Google (ex.: "Melasma tem cura? O que funciona de verdade").
 - Ética CFM: informação, nunca promessa; procedimentos estéticos sempre explicados de forma neutra e com "avaliação individual".
+- Nunca usar o termo "Facetelling" (marca registrada de terceiros). Para a leitura/análise facial da Dra. Clarissa, usar sempre "Método Essência®".
 
 ## Já publicados
 - Pintas: quando se preocupar? A regra do ABCDE e o Dezembro Laranja
