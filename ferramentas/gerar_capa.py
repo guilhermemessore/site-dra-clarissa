@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Gera a capa de um post do blog (1464x823 JPG) na identidade do site.
 
-Uso: python3 ferramentas/gerar_capa.py "<titulo>" "<categoria>" site/img/blog-<slug>.jpg [palavra-destaque]
+PLANO B: as capas oficiais são FOTOS sem texto (ferramentas/capa_foto.py).
+Use este script só se não for possível baixar foto, e sempre com --sem-texto.
+
+Uso: python3 ferramentas/gerar_capa.py "<titulo>" "<categoria>" site/img/blog-<slug>.jpg --sem-texto
 
 Não depende de internet: usa as fontes de ferramentas/fontes-capa/.
 A cor, o desenho e a composição variam com a categoria e o título,
@@ -101,9 +104,11 @@ def motivo(d, tipo, cx, cy, r, cor, rnd, S=1):
             d.arc([cx-rr, cy-rr, cx+rr, cy+rr], 200+k*6, 340-k*6, fill=cor, width=w if k % 2 == 0 else 2*S)
 
 def main():
-    if len(sys.argv) < 4:
+    sem_texto = "--sem-texto" in sys.argv
+    args = [a for a in sys.argv[1:] if a != "--sem-texto"]
+    if len(args) < 3:
         sys.exit(__doc__)
-    titulo, categoria, saida = sys.argv[1], sys.argv[2], sys.argv[3]
+    titulo, categoria, saida = args[0], args[1], args[2]
     cat = categoria.strip().lower()
     claro, quente, acento, texto = (hexrgb(c) for c in PALETAS.get(cat, PADRAO))
     rnd = random.Random(int(hashlib.md5(titulo.encode()).hexdigest()[:8], 16))
@@ -128,10 +133,15 @@ def main():
     # Desenho do tema, à direita
     S = 3  # desenha em escala maior e reduz, para traços suaves
     des = Image.new("RGBA", (W*S, H*S), (0, 0, 0, 0)); dd = ImageDraw.Draw(des)
-    cx, cy, r = int(W*.79)*S, int(H*.5)*S, 230*S
+    cx, cy, r = int(W*(.5 if sem_texto else .79))*S, int(H*.5)*S, 230*S
     dd.ellipse([cx-r-40*S, cy-r-40*S, cx+r+40*S, cy+r+40*S], fill=mix(claro, (255, 255, 255), .35) + (150,))
     motivo(dd, MOTIVOS.get(cat, "arcos"), cx, cy, r, acento + (235,), rnd, S)
     img = Image.alpha_composite(img, des.resize((W, H), Image.LANCZOS))
+
+    if sem_texto:  # plano B: só o desenho, sem nenhuma letra
+        os.makedirs(os.path.dirname(os.path.abspath(saida)), exist_ok=True)
+        img.convert("RGB").save(saida, "JPEG", quality=86, optimize=True, progressive=True)
+        print(saida); return
 
     d = ImageDraw.Draw(img)
     x0, larg = 96, int(W*.52)
