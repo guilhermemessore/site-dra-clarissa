@@ -15,12 +15,13 @@
 - Sol no Vale do Paraíba: como proteger a pele no dia a dia
 - Quando procurar um dermatologista? 8 sinais
 - Melasma tem cura? O que realmente ajuda a controlar as manchas no verão (publicado em 2026-12-02)
+- 📍 Protetor solar na praia: como curtir o Litoral Norte e a Barra sem manchas (publicado em 2026-12-04)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
 2. Queda de cabelo feminina: quando é normal e quando procurar a dermatologista — Cabelos
 3. Botox: para que serve, quanto tempo dura e quem pode aplicar — Estética
-4. 📍 Protetor solar para praia: Litoral Norte (Ubatuba, Caraguatatuba, Ilhabela) e praias da Barra sem manchas — Prevenção
+4. ~~📍 Protetor solar para praia: Litoral Norte (Ubatuba, Caraguatatuba, Ilhabela) e praias da Barra sem manchas — Prevenção~~ ✅ publicado em 2026-12-04
 5. Acne adulta em mulheres: por que aparece depois dos 25 — Acne
 6. Pele na menopausa: o que muda e como cuidar — Pele da mulher
 7. 📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (SJC, São Luiz do Paraitinga) — Cuidados diários
