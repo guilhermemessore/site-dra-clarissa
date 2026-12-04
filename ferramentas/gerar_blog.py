@@ -3,7 +3,7 @@
 
 Uso:  python3 gerar_blog.py posts.json PASTA_DO_SITE
 Lê posts.json (lista de posts) e (re)escreve, dentro de PASTA_DO_SITE:
-  blog/index.html, blog/<slug>.html, blog/blog.css e sitemap.xml
+  blog/index.html, blog/<slug>.html, blog/blog.css, sitemap.xml e a seção de artigos do llms.txt
 Cada post em posts.json:
   {"slug","titulo","descricao","data":"AAAA-MM-DD","categoria","imagem":"clarissa-xxx.jpg",
    "leitura_min", "palavras_chave":[...], "corpo_html", "faq":[{"p","r"}]}
@@ -150,8 +150,8 @@ def footer(prefix, ano='2026'):
 
 def topo(prefix):
     return f'''<header class="top"><div class="wrap">
-<a class="logo" href="{prefix}index.html" style="flex-direction:row;align-items:center;gap:12px"><img src="{prefix}img/logo-c.png" alt="" width="46" height="46" style="border-radius:50%"><span style="display:flex;flex-direction:column"><b>Clarissa Caramez</b><small style="letter-spacing:2px">Dermatologista Especialista pela SBD</small></span></a>
-<nav class="nav" aria-label="Menu"><a href="{prefix}index.html#sobre">A médica</a><a href="{prefix}index.html#dermatologia">Dermatologia</a><a href="{prefix}index.html#metodo">Método Essência®</a><a href="{prefix}blog/">Blog</a><a href="{prefix}index.html#agendar">Onde atendo</a></nav>
+<a class="logo" href="{prefix}" style="flex-direction:row;align-items:center;gap:12px"><img src="{prefix}img/logo-c.png" alt="" width="46" height="46" style="border-radius:50%"><span style="display:flex;flex-direction:column"><b>Clarissa Caramez</b><small style="letter-spacing:2px">Dermatologista Especialista pela SBD</small></span></a>
+<nav class="nav" aria-label="Menu"><a href="{prefix}#sobre">A médica</a><a href="{prefix}#dermatologia">Dermatologia</a><a href="{prefix}#metodo">Método Essência®</a><a href="{prefix}blog/">Blog</a><a href="{prefix}#agendar">Onde atendo</a></nav>
 </div></header>'''
 
 
@@ -275,6 +275,18 @@ def sitemap(posts):
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{linhas}\n</urlset>\n'
 
 
+def llms(raiz, posts):
+    """Reescreve só a seção '## Artigos do blog' do llms.txt, mantendo o resto do arquivo."""
+    caminho = os.path.join(raiz, "llms.txt")
+    if not os.path.exists(caminho):
+        return
+    texto = open(caminho, encoding="utf-8").read()
+    marca = "## Artigos do blog"
+    base = texto.split(marca)[0].rstrip() + "\n\n"
+    itens = "\n".join(f"- [{p['titulo']}]({SITE}/blog/{p['slug']}.html): {p['descricao']}" for p in posts)
+    open(caminho, "w", encoding="utf-8").write(base + marca + "\n" + itens + "\n")
+
+
 def main():
     posts = json.load(open(sys.argv[1], encoding="utf-8"))
     raiz = sys.argv[2]
@@ -285,6 +297,7 @@ def main():
         open(os.path.join(raiz, "blog", p["slug"] + ".html"), "w", encoding="utf-8").write(pagina_post(p, posts))
     open(os.path.join(raiz, "blog", "index.html"), "w", encoding="utf-8").write(pagina_indice(posts))
     open(os.path.join(raiz, "sitemap.xml"), "w", encoding="utf-8").write(sitemap(posts))
+    llms(raiz, posts)
     print(f"{len(posts)} posts gerados em {raiz}/blog")
 
 

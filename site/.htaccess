@@ -27,8 +27,12 @@ Options -Indexes
   Header always set X-Frame-Options "SAMEORIGIN"
 </IfModule>
 
-# Ative as 4 linhas abaixo (tire o #) SOMENTE depois que o SSL (cadeado) estiver ativo no cPanel
-# RewriteEngine On
-# RewriteCond %{HTTPS} off [OR]
-# RewriteCond %{HTTP_HOST} !^www\. [NC]
-# RewriteRule ^ https://www.draclarissacaramez.com%{REQUEST_URI} [L,R=301]
+# Redirecionamento 301: tudo para https://www (SSL ativo desde dez/2026)
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^ https://www.draclarissacaramez.com%{REQUEST_URI} [L,R=301]
+
+# /index.html -> / (evita duas URLs para a mesma página)
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^ https://www.draclarissacaramez.com/%1 [L,R=301]
