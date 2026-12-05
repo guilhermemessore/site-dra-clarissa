@@ -20,6 +20,7 @@
 - 📍 Protetor solar na praia: como curtir o Litoral Norte e a Barra sem manchas (publicado em 2026-12-04)
 - Queda de cabelo feminina: quando é normal e quando procurar a dermatologista (publicado em 2026-12-04)
 - Botox (toxina botulínica): para que serve, quanto tempo dura e quem pode aplicar (publicado em 2026-12-04)
+- 📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (publicado em 2026-12-05)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -28,7 +29,7 @@
 4. ~~📍 Protetor solar para praia: Litoral Norte (Ubatuba, Caraguatatuba, Ilhabela) e praias da Barra sem manchas — Prevenção~~ ✅ publicado em 2026-12-04
 5. Acne adulta em mulheres: por que aparece depois dos 25 — Acne
 6. Pele na menopausa: o que muda e como cuidar — Pele da mulher
-7. 📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (SJC, São Luiz do Paraitinga) — Cuidados diários
+7. ~~📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (SJC, São Luiz do Paraitinga) — Cuidados diários~~ ✅ publicado em 2026-12-05
 8. Bioestimulador de colágeno: o que é e para quem é indicado — Estética
 9. Rosácea: o rosto vermelho que piora no calor — Saúde da pele
 10. 📍 Pele oleosa no calor de São José dos Campos: como controlar sem agredir — Cuidados diários
