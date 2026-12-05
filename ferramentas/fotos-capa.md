@@ -1,13 +1,15 @@
 # Fotos de capa do blog
 
-Uma linha por post: slug | URL da foto | autor/fonte. Nunca reutilizar a mesma foto em dois posts.
+Uma linha por post: slug | foto (id no Moda / Unsplash) | autor. Nunca reutilizar a mesma foto em dois posts.
+Fotos do Unsplash (licença Unsplash: uso gratuito, inclusive comercial).
 
 ## Capas pendentes de foto (estão com o plano B, sem texto)
-- melasma-tem-cura-o-que-ajuda-a-controlar-as-manchas-no-verao
-- protetor-solar-na-praia-litoral-norte-e-barra-sem-manchas
-- queda-de-cabelo-feminina-quando-e-normal-e-quando-procurar-dermatologista
+(nenhuma)
 
 ## Fotos usadas
 - pintas-quando-se-preocupar-regra-abcde-dezembro-laranja | blog-pintas-dermatoscopia.jpg | (foto original do site)
 - protetor-solar-no-vale-do-paraiba-como-proteger-a-pele | blog-protecao-solar.jpg | (foto original do site)
 - quando-procurar-um-dermatologista-sinais | blog-quando-procurar-dermatologista.jpg | (foto original do site)
+- melasma-tem-cura-o-que-ajuda-a-controlar-as-manchas-no-verao | stock_unsplash_Q9MOgBAPHqQ | lucas mendes (Unsplash)
+- protetor-solar-na-praia-litoral-norte-e-barra-sem-manchas | stock_unsplash_xw84LWIz-pE | Harry Le (Unsplash)
+- queda-de-cabelo-feminina-quando-e-normal-e-quando-procurar-dermatologista | stock_unsplash_WCPg9ROZbM0 | Element5 Digital (Unsplash)
