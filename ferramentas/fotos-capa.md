@@ -13,3 +13,4 @@ Fotos do Unsplash (licença Unsplash: uso gratuito, inclusive comercial).
 - melasma-tem-cura-o-que-ajuda-a-controlar-as-manchas-no-verao | stock_unsplash_Q9MOgBAPHqQ | lucas mendes (Unsplash)
 - protetor-solar-na-praia-litoral-norte-e-barra-sem-manchas | stock_unsplash_xw84LWIz-pE | Harry Le (Unsplash)
 - queda-de-cabelo-feminina-quando-e-normal-e-quando-procurar-dermatologista | stock_unsplash_WCPg9ROZbM0 | Element5 Digital (Unsplash)
+- toxina-botulinica-botox-para-que-serve-quanto-tempo-dura-quem-pode-aplicar | stock_unsplash_IvIq2emytZE | Tim Mossholder (Unsplash)
