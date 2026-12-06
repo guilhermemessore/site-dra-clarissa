@@ -263,11 +263,20 @@ def pagina_indice(posts):
 </main>''' + rodape("../") + "</body></html>\n"
 
 
+# Páginas fixas geradas por gerar_paginas.py: (pasta, data da última mudança, imagem principal)
+PAGINAS = [
+    ("dermatologista-sao-jose-dos-campos", "2026-12-06", "clarissa-janela.jpg"),
+    ("analise-facial", "2026-12-06", "clarissa-notebook.jpg"),
+]
+
+
 def sitemap(posts):
     hoje = datetime.date.today().isoformat()
     urls = [(f"{SITE}/", hoje), (f"{SITE}/blog/", posts[0]["data"] if posts else hoje)]
+    urls += [(f"{SITE}/{slug}/", data) for slug, data, _ in PAGINAS]
     urls += [(f"{SITE}/blog/{p['slug']}.html", p.get("atualizado", p["data"])) for p in posts]
     imgs = {f"{SITE}/": "clarissa-janela.jpg"}
+    imgs.update({f"{SITE}/{slug}/": img for slug, _, img in PAGINAS})
     imgs.update({f"{SITE}/blog/{p['slug']}.html": p["imagem"] for p in posts})
     def linha(u, d):
         im = f"<image:image><image:loc>{SITE}/img/{imgs[u]}</image:loc></image:image>" if u in imgs else ""
