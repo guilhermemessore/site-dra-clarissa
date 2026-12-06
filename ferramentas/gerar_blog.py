@@ -144,7 +144,7 @@ def footer(prefix, ano='2026'):
 </div>
 <div style="max-width:1136px;margin:56px auto 0;padding:24px 0 40px;width:calc(100% - 64px);border-top:1px solid #6E5448;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:#DCC8BA">
 <span>© {ano} Dra. Clarissa Caramez. Todos os direitos reservados.</span>
-<span style="display:flex;flex-wrap:wrap;gap:24px"><a href="https://www.instagram.com/dra.clarissacaramez/" style="color:#DCC8BA" target="_blank" rel="noopener">Instagram @dra.clarissacaramez</a><a href="{prefix}politica-de-privacidade.html" style="color:#DCC8BA">Política de privacidade</a></span>
+<span style="display:flex;flex-wrap:wrap;gap:24px"><a href="https://www.instagram.com/dra.clarissacaramez/" style="color:#DCC8BA" target="_blank" rel="noopener">Instagram @dra.clarissacaramez</a><a href="{prefix}politica-de-privacidade.html" style="color:#DCC8BA">Política de privacidade</a><a href="#" data-cookie-prefs style="color:#DCC8BA">Preferências de cookies</a></span>
 </div>
 </footer>'''
 
@@ -186,6 +186,7 @@ def head(titulo, descricao, url, imagem, extra_ld, prefix, tipo="article"):
 {FONTES}
 <link rel="stylesheet" href="{prefix}blog/blog.css">
 <script type="application/ld+json">{json.dumps(extra_ld, ensure_ascii=False)}</script>
+<script src="/js/consent.js?v=1"></script>
 </head><body>'''
 
 
