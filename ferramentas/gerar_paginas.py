@@ -218,6 +218,136 @@ ANALISE_LD = {
 }
 
 
+# ---------------------------------------------------------------- Rio de Janeiro (Barra da Tijuca)
+WA_BARRA = whats("Olá, Dra. Clarissa! Vim pela página da Barra da Tijuca e gostaria de agendar uma consulta no Rio de Janeiro.")
+WA_RIO = whats("Olá, Dra. Clarissa! Vim pela página do Rio de Janeiro e gostaria de agendar uma consulta.")
+MAPA = ('<iframe title="Mapa: Clínica Anima, Av. das Américas 2480, Bloco 3, Barra da Tijuca" '
+        'src="https://www.google.com/maps?q=Av.+das+Am%C3%A9ricas,+2480,+Bloco+3,+Barra+da+Tijuca,+Rio+de+Janeiro&amp;output=embed" '
+        'loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:300px;border:0;border-radius:22px;margin:8px 0 20px"></iframe>')
+MAPS_LINK = "https://www.google.com/maps/place/?q=place_id:ChIJAaA36D_amwARS6eO77fLBK0"
+LK = 'style="color:var(--acc);border-bottom:1px solid var(--acc)"'
+
+ENDERECO_LD = {"@type": "Place", "name": "Clínica Anima Saúde Integrada — LEAD Américas",
+               "address": {"@type": "PostalAddress", "streetAddress": "Av. das Américas, 2480, Bloco 3, sala 244",
+                           "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22640-101",
+                           "addressCountry": "BR"},
+               "geo": {"@type": "GeoCoordinates", "latitude": -22.9981232, "longitude": -43.3372362},
+               "hasMap": MAPS_LINK}
+
+BARRA_FAQ = [
+    ("Onde fica o consultório da Dra. Clarissa na Barra da Tijuca?",
+     "Na Clínica Anima Saúde Integrada, no LEAD Américas: Av. das Américas, 2480, Bloco 3, sala 244, Barra da Tijuca, Rio de Janeiro, CEP 22640-101."),
+    ("Qual o horário de atendimento?",
+     "De segunda a sexta, das 9h às 18h, com hora marcada. O agendamento é feito pelo WhatsApp (21) 97143-1271."),
+    ("Preciso de encaminhamento para marcar?",
+     "Não. Você pode agendar diretamente pelo WhatsApp, seja para tratar um problema de pele, fazer o check-up das pintas ou um cuidado estético."),
+    ("A Dra. Clarissa atende crianças e idosos?",
+     "Sim. Ela atende todas as idades, de crianças a idosos, incluindo gestantes e mulheres na menopausa."),
+    ("Dá para fazer a análise facial na Barra?",
+     "Sim. O Método Essência® pode ser feito presencialmente no consultório da Barra da Tijuca ou online."),
+    ("A Dra. Clarissa tem título de especialista?",
+     "Sim. Ela tem título de especialista em Dermatologia (RQE 21480) e é Membro Titular da Sociedade Brasileira de Dermatologia. Você pode conferir na busca de médicos do CFM (portal.cfm.org.br)."),
+]
+
+BARRA_CORPO = f'''
+<p>A Dra. Clarissa Caramez atende na <strong>Barra da Tijuca</strong>, na <strong>Clínica Anima Saúde Integrada</strong>, dentro do LEAD Américas. É médica dermatologista com <strong>título de especialista (RQE 21480)</strong>, Membro Titular da Sociedade Brasileira de Dermatologia, e há mais de 15 anos cuida da pele de pacientes e famílias inteiras no Rio.</p>
+
+<div class="destaque">
+<p><strong>Endereço:</strong> Av. das Américas, 2480, Bloco 3, sala 244 (LEAD Américas), Barra da Tijuca, Rio de Janeiro, RJ, 22640-101</p>
+<p style="margin-top:10px"><strong>Horário:</strong> segunda a sexta, das 9h às 18h, com hora marcada</p>
+<p style="margin-top:10px"><strong>Agendamento:</strong> <a href="{WA_BARRA}" target="_blank" rel="noopener" {LK}>WhatsApp (21) 97143-1271</a></p>
+</div>
+{MAPA}
+<p><a href="{MAPS_LINK}" target="_blank" rel="noopener" {LK}>Abrir no Google Maps</a></p>
+
+<h2>O que você encontra no consultório</h2>
+<ul>
+<li><strong>Doenças da pele:</strong> acne, rosácea, dermatites, psoríase, vitiligo, melasma, micoses, urticária e verrugas.</li>
+<li><strong>Check-up da pele e das pintas:</strong> exame completo com dermatoscopia e acompanhamento de pintas, essencial para quem vive perto da praia.</li>
+<li><strong>Pequenas cirurgias:</strong> biópsias e retirada de pintas, cistos e lesões no próprio consultório.</li>
+<li><strong>Cabelos e unhas:</strong> queda de cabelo, alopecias, couro cabeludo e unhas.</li>
+<li><strong>Estética com naturalidade:</strong> toxina botulínica, preenchimento com ácido hialurônico, skinboosters, bioestimuladores de colágeno, ultrassom microfocado e tratamento de manchas e cicatrizes.</li>
+<li><strong>Análise facial:</strong> o <a href="../analise-facial/" {LK}>Método Essência®</a>, leitura facial em 10 dimensões para rejuvenescer sem deixar de ser você.</li>
+</ul>
+
+<h2>Pele de quem vive na Barra</h2>
+<p>Sol forte o ano inteiro, praia, piscina, calor e umidade deixam marcas na pele: manchas e melasma que escurecem no verão, acne e oleosidade, micoses, envelhecimento precoce e, com o tempo, maior risco de câncer de pele. Por isso a consulta inclui sempre um olhar para a prevenção, e não só para a queixa do dia.</p>
+<ul>
+<li><a href="../blog/protetor-solar-na-praia-litoral-norte-e-barra-sem-manchas.html" style="color:var(--acc)">Protetor solar na praia: como curtir a Barra sem manchas</a></li>
+<li><a href="../blog/melasma-tem-cura-o-que-ajuda-a-controlar-as-manchas-no-verao.html" style="color:var(--acc)">Melasma tem cura? O que ajuda a controlar as manchas no verão</a></li>
+<li><a href="../blog/pintas-quando-se-preocupar-regra-abcde-dezembro-laranja.html" style="color:var(--acc)">Pintas: quando se preocupar? A regra do ABCDE</a></li>
+</ul>
+
+<h2>Como é a consulta</h2>
+<p>Consulta sem pressa, com tempo para ouvir sua história. O exame vai do couro cabeludo aos pés, inclusive as pintas que você nem lembrou de mostrar. Cada indicação é explicada com calma, e você decide no seu tempo, sem pressão por procedimentos.</p>
+<p>Também atende pacientes de toda a <a href="../dermatologista-rio-de-janeiro/" {LK}>cidade do Rio de Janeiro</a>, especialmente da Zona Oeste.</p>
+'''
+
+BARRA_LD = {
+    "@context": "https://schema.org", "@type": "WebPage",
+    "@id": SITE + "/dermatologista-barra-da-tijuca/#pagina",
+    "url": SITE + "/dermatologista-barra-da-tijuca/",
+    "name": "Dermatologista na Barra da Tijuca — Dra. Clarissa Caramez",
+    "inLanguage": "pt-BR", "isPartOf": {"@id": SITE + "/#site"},
+    "about": MEDICA, "mainEntity": MEDICA, "contentLocation": ENDERECO_LD,
+}
+
+RIO_FAQ = [
+    ("Em que bairro a Dra. Clarissa atende no Rio de Janeiro?",
+     "Na Barra da Tijuca, na Clínica Anima Saúde Integrada (LEAD Américas, Av. das Américas, 2480, Bloco 3, sala 244)."),
+    ("Ela atende moradores do Recreio, Jacarepaguá e outros bairros?",
+     "Sim. O consultório fica na Av. das Américas e recebe pacientes de toda a cidade, especialmente da Zona Oeste: Barra, Recreio, Jacarepaguá, Itanhangá, Vargens e região."),
+    ("Por que escolher uma dermatologista com RQE?",
+     "O RQE mostra que o médico tem título de especialista em Dermatologia registrado no Conselho de Medicina. A Dra. Clarissa tem RQE 21480 e é Membro Titular da SBD. Dá para conferir na busca de médicos do CFM."),
+    ("Ela trata doenças de pele ou só faz estética?",
+     "As duas coisas. A Dra. Clarissa é dermatologista completa: trata doenças da pele, cabelos e unhas, faz prevenção do câncer de pele e pequenas cirurgias, e também cuida da estética com naturalidade."),
+    ("Posso me consultar online?",
+     "A análise facial do Método Essência® pode ser feita online. Algumas avaliações, como o exame das pintas, precisam ser presenciais. A equipe orienta pelo WhatsApp."),
+    ("Como agendar?",
+     "Pelo WhatsApp (21) 97143-1271. A equipe confirma o melhor dia e horário, de segunda a sexta, das 9h às 18h."),
+]
+
+RIO_CORPO = f'''
+<p>Morar no Rio é conviver com sol intenso o ano inteiro, calor, umidade e praia. A pele sente: manchas que voltam todo verão, acne e oleosidade, micoses, queda de cabelo, envelhecimento antes da hora e mais risco de câncer de pele. A <strong>Dra. Clarissa Caramez</strong>, dermatologista com <strong>título de especialista (RQE 21480)</strong> e Membro Titular da SBD, cuida de tudo isso com o mesmo rigor, do diagnóstico à estética.</p>
+
+<div class="destaque"><p><strong>Onde:</strong> <a href="../dermatologista-barra-da-tijuca/" {LK}>consultório na Barra da Tijuca</a>, na Clínica Anima Saúde Integrada (LEAD Américas, Av. das Américas, 2480). Segunda a sexta, das 9h às 18h. Agendamento pelo <a href="{WA_RIO}" target="_blank" rel="noopener" {LK}>WhatsApp (21) 97143-1271</a>.</p></div>
+
+<h2>Uma dermatologista para a pele inteira</h2>
+<p>Em vez de procurar um médico para cada queixa, você tem um só olhar para a pele, os cabelos e as unhas, em todas as idades:</p>
+<ul>
+<li><strong>Tratamento de doenças da pele:</strong> acne, rosácea, dermatite atópica e seborreica, psoríase, vitiligo, melasma, micoses, urticária e herpes.</li>
+<li><strong>Prevenção do câncer de pele:</strong> check-up completo, dermatoscopia e acompanhamento de pintas.</li>
+<li><strong>Cirurgia dermatológica:</strong> biópsias e retirada de pintas, cistos e lesões.</li>
+<li><strong>Tricologia e unhas:</strong> queda de cabelo, alopecia androgenética e areata, unhas frágeis e micoses.</li>
+<li><strong>Envelhecer bem:</strong> toxina botulínica, preenchimento, skinboosters, bioestimuladores e tratamento de manchas, sempre sem exageros.</li>
+</ul>
+
+<h2>Estética com identidade</h2>
+<p>A Dra. Clarissa não acredita em rostos iguais. Antes de qualquer procedimento, ela busca entender o que o seu rosto comunica. Para quem quer ir além, o <a href="../analise-facial/" {LK}>Método Essência®</a> une a dermatologia à leitura facial em 10 dimensões e termina com um plano personalizado para rejuvenescer preservando quem você é.</p>
+
+<h2>Como verificar se o dermatologista é especialista</h2>
+<p>No Rio há muitas clínicas de estética, e nem todo profissional que trata a pele é dermatologista com título. Antes de marcar, procure o nome do médico na busca do Conselho Federal de Medicina: o especialista aparece com RQE em Dermatologia. É uma checagem de um minuto que faz diferença na sua segurança.</p>
+
+<h2>Leituras para a pele carioca</h2>
+<ul>
+<li><a href="../blog/protetor-solar-na-praia-litoral-norte-e-barra-sem-manchas.html" style="color:var(--acc)">Protetor solar na praia: como curtir a Barra sem manchas</a></li>
+<li><a href="../blog/acne-adulta-em-mulheres-por-que-aparece-depois-dos-25.html" style="color:var(--acc)">Acne adulta em mulheres: por que aparece depois dos 25</a></li>
+<li><a href="../blog/queda-de-cabelo-feminina-quando-e-normal-e-quando-procurar-dermatologista.html" style="color:var(--acc)">Queda de cabelo feminina: quando é normal e quando procurar a dermatologista</a></li>
+<li><a href="../blog/pele-na-menopausa-o-que-muda-e-como-cuidar.html" style="color:var(--acc)">Pele na menopausa: o que muda e como cuidar</a></li>
+</ul>
+'''
+
+RIO_LD = {
+    "@context": "https://schema.org", "@type": "WebPage",
+    "@id": SITE + "/dermatologista-rio-de-janeiro/#pagina",
+    "url": SITE + "/dermatologista-rio-de-janeiro/",
+    "name": "Dermatologista no Rio de Janeiro — Dra. Clarissa Caramez",
+    "inLanguage": "pt-BR", "isPartOf": {"@id": SITE + "/#site"},
+    "about": MEDICA, "mainEntity": MEDICA, "contentLocation": ENDERECO_LD,
+    "spatialCoverage": [{"@type": "City", "name": "Rio de Janeiro"}],
+}
+
+
 def main():
     raiz = sys.argv[1] if len(sys.argv) > 1 else "site"
     paginas = {
@@ -243,6 +373,28 @@ def main():
             ANALISE_CORPO, ANALISE_FAQ, ANALISE_LD, WA_ANALISE,
             "Conheça o seu rosto antes de mudar qualquer coisa nele", "Quero fazer minha análise",
             "Análise facial — Método Essência®"),
+        "dermatologista-barra-da-tijuca": pagina(
+            "dermatologista-barra-da-tijuca",
+            "Dermatologista na Barra da Tijuca | Dra. Clarissa Caramez (RQE 21480)",
+            "Dermatologista com título de especialista (RQE 21480) na Barra da Tijuca: Clínica Anima, LEAD Américas, Av. das Américas 2480. Doenças da pele, pintas, cabelos, estética e análise facial.",
+            "Dermatologista na Barra da Tijuca",
+            "Rio de Janeiro · Barra da Tijuca",
+            "Consultório na Clínica Anima, no LEAD Américas. Dermatologia completa, da saúde da pele à estética com naturalidade, com uma especialista Membro Titular da SBD.",
+            "clarissa-mesa.jpg", "Dra. Clarissa recebendo pacientes no consultório",
+            BARRA_CORPO, BARRA_FAQ, BARRA_LD, WA_BARRA,
+            "Agende sua consulta na Barra da Tijuca", "Agendar pelo WhatsApp",
+            "Dermatologista na Barra da Tijuca"),
+        "dermatologista-rio-de-janeiro": pagina(
+            "dermatologista-rio-de-janeiro",
+            "Dermatologista no Rio de Janeiro | Dra. Clarissa Caramez — Especialista SBD",
+            "Dra. Clarissa Caramez, dermatologista especialista (RQE 21480) e Membro Titular da SBD no Rio de Janeiro. Acne, melasma, pintas, queda de cabelo e estética natural. Consultório na Barra da Tijuca.",
+            "Dermatologista no Rio de Janeiro",
+            "Rio de Janeiro · Zona Oeste",
+            "Sol, calor e praia o ano inteiro pedem uma dermatologista atenta. Cuidado completo da pele, dos cabelos e das unhas, com título de especialista e sem exageros.",
+            "clarissa-sorriso-mesa.jpg", "Dra. Clarissa Caramez sorrindo à mesa do consultório",
+            RIO_CORPO, RIO_FAQ, RIO_LD, WA_RIO,
+            "Sua pele merece o olhar de uma especialista", "Agendar pelo WhatsApp",
+            "Dermatologista no Rio de Janeiro"),
     }
     for slug, conteudo in paginas.items():
         os.makedirs(os.path.join(raiz, slug), exist_ok=True)

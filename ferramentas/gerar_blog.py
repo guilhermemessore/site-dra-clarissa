@@ -267,6 +267,8 @@ def pagina_indice(posts):
 PAGINAS = [
     ("dermatologista-sao-jose-dos-campos", "2026-12-06", "clarissa-janela.jpg"),
     ("analise-facial", "2026-12-06", "clarissa-notebook.jpg"),
+    ("dermatologista-barra-da-tijuca", "2026-12-06", "clarissa-mesa.jpg"),
+    ("dermatologista-rio-de-janeiro", "2026-12-06", "clarissa-sorriso-mesa.jpg"),
 ]
 
 
