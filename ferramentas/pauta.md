@@ -23,6 +23,7 @@
 - 📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (publicado em 2026-12-05)
 - Acne adulta em mulheres: por que aparece depois dos 25 e o que ajuda (publicado em 2026-12-05)
 - Pele na menopausa: o que muda e como cuidar (publicado em 2026-12-06)
+- 📍 Pele oleosa no calor de São José dos Campos: como controlar sem agredir (publicado em 2026-12-06)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -34,7 +35,7 @@
 7. ~~📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (SJC, São Luiz do Paraitinga) — Cuidados diários~~ ✅ publicado em 2026-12-05
 8. Bioestimulador de colágeno: o que é e para quem é indicado — Estética
 9. Rosácea: o rosto vermelho que piora no calor — Saúde da pele
-10. 📍 Pele oleosa no calor de São José dos Campos: como controlar sem agredir — Cuidados diários
+10. ~~📍 Pele oleosa no calor de São José dos Campos: como controlar sem agredir — Cuidados diários~~ ✅ publicado em 2026-12-06
 11. Flacidez no rosto: o que dá para fazer sem cirurgia — Envelhecer bem
 12. Queda de cabelo no pós-parto: é normal? — Pele da mulher
 13. 📍 Manchas depois do verão no Vale do Paraíba: como clarear com segurança — Manchas
