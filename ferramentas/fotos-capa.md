@@ -16,3 +16,4 @@ Fotos do Unsplash (licença Unsplash: uso gratuito, inclusive comercial).
 - toxina-botulinica-botox-para-que-serve-quanto-tempo-dura-quem-pode-aplicar | stock_unsplash_IvIq2emytZE | Tim Mossholder (Unsplash)
 - carnaval-no-vale-do-paraiba-sol-glitter-maquiagem-sem-irritar-a-pele | stock_unsplash_Hjp8YxDZ22c | Shannon VanDenHeuvel (Unsplash)
 - acne-adulta-em-mulheres-por-que-aparece-depois-dos-25 | stock_unsplash_3kZvBqduNVE | Curology (Unsplash)
+- pele-na-menopausa-o-que-muda-e-como-cuidar | stock_unsplash_iI7eB2DsiVU | Daria Trofimova (Unsplash)

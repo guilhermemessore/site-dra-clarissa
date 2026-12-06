@@ -22,6 +22,7 @@
 - Botox (toxina botulínica): para que serve, quanto tempo dura e quem pode aplicar (publicado em 2026-12-04)
 - 📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (publicado em 2026-12-05)
 - Acne adulta em mulheres: por que aparece depois dos 25 e o que ajuda (publicado em 2026-12-05)
+- Pele na menopausa: o que muda e como cuidar (publicado em 2026-12-06)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -29,7 +30,7 @@
 3. ~~Botox: para que serve, quanto tempo dura e quem pode aplicar — Estética~~ ✅ publicado em 2026-12-04
 4. ~~📍 Protetor solar para praia: Litoral Norte (Ubatuba, Caraguatatuba, Ilhabela) e praias da Barra sem manchas — Prevenção~~ ✅ publicado em 2026-12-04
 5. ~~Acne adulta em mulheres: por que aparece depois dos 25 — Acne~~ ✅ publicado em 2026-12-05
-6. Pele na menopausa: o que muda e como cuidar — Pele da mulher
+6. ~~Pele na menopausa: o que muda e como cuidar — Pele da mulher~~ ✅ publicado em 2026-12-06
 7. ~~📍 Carnaval no Vale do Paraíba: sol, glitter e maquiagem sem irritar a pele (SJC, São Luiz do Paraitinga) — Cuidados diários~~ ✅ publicado em 2026-12-05
 8. Bioestimulador de colágeno: o que é e para quem é indicado — Estética
 9. Rosácea: o rosto vermelho que piora no calor — Saúde da pele
