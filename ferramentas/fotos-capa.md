@@ -21,3 +21,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - acne-adulta-em-mulheres-por-que-aparece-depois-dos-25 | stock_unsplash_3rwv_lQ4cbM | The Metropolitan Museum of Art (Unsplash) — capa clássica
 - pele-na-menopausa-o-que-muda-e-como-cuidar | stock_unsplash_kAkmmMwNIJo | Content Pixie (Unsplash) — capa clássica
 - pele-oleosa-no-calor-de-sao-jose-dos-campos-como-controlar | stock_unsplash_klJPLSXRNaU | Mikheil Kuzmidi (Unsplash) — capa clássica
+- bioestimulador-de-colageno-o-que-e-e-para-quem-e-indicado | stock_unsplash_CTh-R9OYRK8 | Alvin David (Unsplash) — capa clássica
