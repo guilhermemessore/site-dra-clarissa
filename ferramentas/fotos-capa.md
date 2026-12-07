@@ -22,3 +22,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - pele-na-menopausa-o-que-muda-e-como-cuidar | stock_unsplash_kAkmmMwNIJo | Content Pixie (Unsplash) — capa clássica
 - pele-oleosa-no-calor-de-sao-jose-dos-campos-como-controlar | stock_unsplash_klJPLSXRNaU | Mikheil Kuzmidi (Unsplash) — capa clássica
 - bioestimulador-de-colageno-o-que-e-e-para-quem-e-indicado | stock_unsplash_CTh-R9OYRK8 | Alvin David (Unsplash) — capa clássica
+- rosacea-o-rosto-vermelho-que-piora-no-calor | stock_unsplash_1WlbWTo-a_A | The Cleveland Museum of Art (Unsplash) — Simon Verelst, Flores num vaso (c. 1669), domínio público — capa clássica
