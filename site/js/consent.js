@@ -12,7 +12,7 @@
  *   - Qualquer link com data-cookie-prefs reabre as preferências (está no rodapé).
  */
 (function () {
-  var GA_ID = '';       // ex.: 'G-ABC123DEF4'
+  var GA_ID = 'G-18V0QSJPKV';     // ex.: 'G-ABC123DEF4'
   var PIXEL_ID = '3788012904672934';
 
   var KEY = 'cc_consentimento_v1';

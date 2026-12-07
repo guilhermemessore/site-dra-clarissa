@@ -187,7 +187,7 @@ def head(titulo, descricao, url, imagem, extra_ld, prefix, tipo="article"):
 {FONTES}
 <link rel="stylesheet" href="{prefix}blog/blog.css">
 <script type="application/ld+json">{json.dumps(extra_ld, ensure_ascii=False)}</script>
-<script src="/js/consent.js?v=2"></script>
+<script src="/js/consent.js?v=3"></script>
 </head><body>'''
 
 
