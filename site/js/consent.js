@@ -13,7 +13,7 @@
  */
 (function () {
   var GA_ID = '';       // ex.: 'G-ABC123DEF4'
-  var PIXEL_ID = '';    // ex.: '123456789012345'
+  var PIXEL_ID = '3788012904672934';
 
   var KEY = 'cc_consentimento_v1';
   var VALIDADE = 365 * 24 * 60 * 60 * 1000;
