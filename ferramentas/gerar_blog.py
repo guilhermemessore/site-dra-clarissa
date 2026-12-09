@@ -187,7 +187,7 @@ def head(titulo, descricao, url, imagem, extra_ld, prefix, tipo="article"):
 {FONTES}
 <link rel="stylesheet" href="{prefix}blog/blog.css">
 <script type="application/ld+json">{json.dumps(extra_ld, ensure_ascii=False)}</script>
-<script src="/js/consent.js?v=3"></script>
+<script src="/js/consent.js?v=4"></script>
 </head><body>'''
 
 
@@ -267,9 +267,10 @@ def pagina_indice(posts):
 # Páginas fixas geradas por gerar_paginas.py: (pasta, data da última mudança, imagem principal)
 PAGINAS = [
     ("dermatologista-sao-jose-dos-campos", "2026-12-06", "clarissa-janela.jpg"),
-    ("analise-facial", "2026-12-06", "clarissa-notebook.jpg"),
+    ("analise-facial", "2026-12-09", "clarissa-notebook.jpg"),
     ("dermatologista-barra-da-tijuca", "2026-12-06", "clarissa-mesa.jpg"),
     ("dermatologista-rio-de-janeiro", "2026-12-06", "clarissa-sorriso-mesa.jpg"),
+    ("leitura-facial", "2026-12-09", "clarissa-olhar.jpg"),
 ]
 
 

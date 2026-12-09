@@ -99,6 +99,7 @@
     return 'geral';
   }
   function origemDoLink(a) {
+    if (a.closest('.links')) return 'instagram-bio';
     if (a.closest('footer')) return 'rodape';
     if (a.getAttribute('aria-label') && /whatsapp/i.test(a.getAttribute('aria-label'))) return 'botao-flutuante';
     if (a.closest('#agendar')) return 'onde-atendo';

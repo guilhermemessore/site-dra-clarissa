@@ -160,6 +160,8 @@ ANALISE_FAQ = [
      "Sim. Os três encontros podem ser online, de qualquer cidade. Também é possível fazer presencialmente no Rio de Janeiro e, a partir de fevereiro de 2027, em São José dos Campos."),
     ("Preciso fazer algum procedimento depois?",
      "Não. Você sai com o relatório e o plano de skincare. Se um dia decidir fazer algum procedimento, ele será indicado para preservar a sua essência, e a decisão é sempre sua."),
+    ("Quanto custa o Método Essência®?",
+     "O investimento é informado pelo WhatsApp, junto com as datas disponíveis e o formato (online ou presencial). Os três encontros, o relatório e o plano de skincare estão incluídos."),
     ("Como faço para agendar?",
      "Pelo WhatsApp. A equipe explica as etapas e combina com você o melhor formato e horário."),
 ]
@@ -167,6 +169,23 @@ ANALISE_FAQ = [
 DIMENSOES = ["Proporções e harmonia", "Camadas profundas da face", "Formato do rosto", "Olhos, nariz, boca e queixo",
              "Traços e comportamento", "Perfil facial", "Traços femininos e masculinos", "Assimetrias",
              "O sorriso em movimento", "Como a face envelhece"]
+
+MAPS_AVALIACOES = "https://www.google.com/maps/place/?q=place_id:ChIJAaA36D_amwARS6eO77fLBK0"
+
+# Trechos reais de avaliações públicas (Google e Doctoralia), os mesmos da home.
+DEPOIMENTOS_LISTA = [
+    ("Ela é muito atenciosa, acolhedora e enxerga nossa beleza e nos faz nos enxergamos e valorizamos cada traço! "
+     "Uma consulta diferenciada pois acaba sendo terapêutica.", "Avaliação no Google"),
+    ("Mãos leves que nos deixam mais bonitas de forma suave e, o mais importante, sem exageros! "
+     "Que sorte a minha ter você como dermato para me ajudar a envelhecer bem!", "Avaliação no Google"),
+    ("Atendimento impecável, atenciosa, explica com muita clareza e os resultados foram maravilhosos. "
+     "O mais importante é que ficou natural.", "Consulta verificada no Doctoralia"),
+]
+DEPOIMENTOS = ('<div style="display:grid;gap:16px;margin:8px 0 16px">' + "".join(
+    f'<figure style="margin:0;background:var(--bg2);border-radius:22px;padding:24px 28px">'
+    f'<blockquote style="margin:0 0 10px;font-family:\'Cormorant Garamond\',serif;font-size:22px;line-height:1.35">“{gb.e(t)}”</blockquote>'
+    f'<figcaption style="font-size:13px;letter-spacing:1px;color:var(--soft)">Paciente · {f}</figcaption></figure>'
+    for t, f in DEPOIMENTOS_LISTA) + '</div>')
 
 ANALISE_CORPO = f'''
 <p>A primeira impressão se forma em uma fração de segundo, e é o rosto que fala primeiro. O <strong>Método Essência®</strong> é a consulta de análise facial da Dra. Clarissa Caramez: une o olhar da dermatologista à leitura da face para entender o que o seu rosto comunica e construir um plano de cuidado que <strong>preserve a sua identidade, em vez de transformá-la</strong>.</p>
@@ -200,8 +219,30 @@ ANALISE_CORPO = f'''
 <h2>Por que fazer com uma dermatologista</h2>
 <p>A leitura facial ganha outro peso quando é feita por uma médica especialista em pele. A Dra. Clarissa tem <strong>título de especialista em Dermatologia (RQE 21480)</strong> e é Membro Titular da SBD. Ela avalia, junto com a face, a saúde e a qualidade da pele, e só indica o que faz sentido para você.</p>
 
+<h2>O que você leva</h2>
+<ul>
+<li><strong>Um relatório da sua face:</strong> as proporções, os terços e o ponto de maior expressão do seu rosto, explicados de um jeito que você entende.</li>
+<li><strong>Um plano de skincare personalizado:</strong> o que usar de manhã e à noite, sem excessos e sem produtos desnecessários.</li>
+<li><strong>Um mapa para o futuro:</strong> o que preservar, o que pode ser suavizado e em que ordem, para que qualquer procedimento, se um dia você quiser, siga o seu rosto e não uma tendência.</li>
+<li><strong>Clareza para decidir:</strong> você sai sabendo o que faz sentido para você, sem pressão e no seu tempo.</li>
+</ul>
+
 <h2>Onde fazer</h2>
 <p><strong>Online</strong>, de qualquer cidade. <strong>Presencial</strong> no Rio de Janeiro, na Clínica Anima, Barra da Tijuca, e <a href="../dermatologista-sao-jose-dos-campos/" style="color:var(--acc);border-bottom:1px solid var(--acc)">em São José dos Campos a partir de fevereiro de 2027</a>.</p>
+
+<h2>Como agendar</h2>
+<ol>
+<li><strong>Chame no WhatsApp</strong> e conte, em poucas palavras, o que você busca.</li>
+<li><strong>Escolha o formato:</strong> online ou presencial, e os horários dos três encontros.</li>
+<li><strong>Receba o formulário</strong> e as orientações para as fotos antes do primeiro encontro.</li>
+</ol>
+<p><a href="{WA_ANALISE}" target="_blank" rel="noopener" style="color:var(--acc);border-bottom:1px solid var(--acc)">Quero agendar o Método Essência® pelo WhatsApp</a></p>
+
+<h2>O que dizem as pacientes</h2>
+{DEPOIMENTOS}
+<p style="font-size:15px"><a href="{MAPS_AVALIACOES}" target="_blank" rel="noopener" style="color:var(--acc);border-bottom:1px solid var(--acc)">Ver todas as avaliações no Google</a> · <a href="https://www.doctoralia.com.br/perfil/clarissa-caramez" target="_blank" rel="noopener" style="color:var(--acc);border-bottom:1px solid var(--acc)">Avaliações no Doctoralia</a></p>
+
+<div class="destaque"><p><strong>Quer começar se observando?</strong> Leia o guia <a href="../leitura-facial/" style="color:var(--acc);border-bottom:1px solid var(--acc)">Leitura facial: as 10 dimensões do seu rosto</a>, com uma pergunta simples para cada dimensão, para fazer em frente ao espelho.</p></div>
 '''
 
 ANALISE_LD = {
@@ -216,6 +257,125 @@ ANALISE_LD = {
     "relevantSpecialty": "Dermatology",
     "provider": MEDICA,
 }
+
+
+# ---------------------------------------------------------------- Leitura facial (guia das 10 dimensões)
+WA_GUIA = whats("Olá, Dra. Clarissa! Li o guia das 10 dimensões do rosto no site e gostaria de saber mais sobre o Método Essência.")
+
+GUIA_DIMENSOES = [
+    ("Proporções e harmonia",
+     "Como as partes do rosto se relacionam entre si. Não existe proporção “certa”: existe o equilíbrio que é seu.",
+     "Quando você se olha de frente, algum ponto parece “pesar” mais que os outros?"),
+    ("Camadas profundas da face",
+     "Osso, gordura, músculo e pele. Com o tempo, cada camada muda de um jeito, e é isso que muda o desenho do rosto.",
+     "Comparando com uma foto de dez anos atrás, o que mudou primeiro: o contorno, as maçãs do rosto ou a pele?"),
+    ("Formato do rosto",
+     "Mais oval, mais quadrado, mais longo ou mais curto. O formato orienta o que valorizar e o que deixar como está.",
+     "Que palavra descreve o contorno do seu rosto: suave, marcado, alongado ou arredondado?"),
+    ("Olhos, nariz, boca e queixo",
+     "Os traços que mais chamam a atenção na conversa e como eles conversam entre si.",
+     "Qual traço as pessoas costumam elogiar em você? E qual você gostaria que aparecesse mais?"),
+    ("Traços e comportamento",
+     "As mensagens que o rosto passa sem querer: cansaço, tristeza ou braveza que não correspondem a como você se sente.",
+     "Já perguntaram se você estava cansada ou chateada num dia em que estava bem?"),
+    ("Perfil facial",
+     "O rosto visto de lado: testa, nariz, lábios, queixo e a linha da mandíbula.",
+     "Você evita fotos de perfil? Se sim, o que incomoda?"),
+    ("Traços femininos e masculinos",
+     "Todo rosto mistura características mais delicadas e mais marcantes. Entender essa mistura evita resultados que não combinam com você.",
+     "Você se sente mais à vontade quando parece mais delicada ou mais marcante?"),
+    ("Assimetrias",
+     "Nenhum rosto é simétrico, e isso faz parte da beleza. Algumas assimetrias contam sua história; outras só chamam atenção.",
+     "Você tem um “lado bom” nas fotos? O que muda do outro lado?"),
+    ("O sorriso em movimento",
+     "Como o rosto se transforma quando você sorri e fala. Um rosto bonito parado precisa continuar sendo você em movimento.",
+     "Você gosta do seu sorriso em vídeo tanto quanto nas fotos?"),
+    ("Como a face envelhece",
+     "Cada rosto envelhece de um jeito, conforme a genética, o sol e os hábitos. Saber o seu padrão permite cuidar antes, e com menos.",
+     "Nas mulheres da sua família, o que aparece primeiro com a idade?"),
+]
+
+GUIA_CORPO = f'''
+<p>Antes de pensar em qualquer tratamento, vale fazer uma pergunta mais simples: <strong>o que o seu rosto comunica hoje?</strong> A leitura facial é o primeiro passo do <a href="../analise-facial/" style="color:var(--acc);border-bottom:1px solid var(--acc)">Método Essência®</a>, a consulta de análise facial da Dra. Clarissa Caramez. Neste guia, você conhece as 10 dimensões que ela observa e encontra uma pergunta para fazer a si mesma em frente ao espelho.</p>
+
+<div class="destaque"><p><strong>Como usar este guia:</strong> escolha um lugar com luz natural, prenda o cabelo e olhe para o seu rosto sem maquiagem, de frente e de lado. Anote as respostas. Elas não são um diagnóstico: são um jeito de começar a se conhecer.</p></div>
+
+{"".join(f'<h2>{i}. {nome}</h2><p>{gb.e(oque)}</p><p><em>Para você observar:</em> {gb.e(pergunta)}</p>' for i, (nome, oque, pergunta) in enumerate(GUIA_DIMENSOES, 1))}
+
+<h2>E depois das respostas?</h2>
+<p>As suas anotações mostram como você se vê. A leitura feita por uma dermatologista com título de especialista mostra o restante: a qualidade da pele, as camadas profundas, as proporções medidas e o seu padrão de envelhecimento. No Método Essência®, essa leitura vira um relatório e um plano de cuidado para <strong>rejuvenescer sem deixar de ser você</strong>.</p>
+'''
+
+GUIA_FAQ = [
+    ("O que é leitura facial?",
+     "É a observação organizada do rosto: proporções, formato, traços, expressões, assimetrias e a forma como a face envelhece. Feita por uma dermatologista, serve para planejar cuidados que respeitem a identidade de cada pessoa."),
+    ("Leitura facial e análise facial são a mesma coisa?",
+     "A leitura facial é a etapa de observação. A análise facial do Método Essência® vai além: soma a avaliação da pele, a medida das proporções e dos terços da face e termina com um relatório e um plano personalizado."),
+    ("Dá para fazer a leitura facial sozinha?",
+     "Dá para começar, com as perguntas deste guia. Mas a avaliação das camadas profundas, da qualidade da pele e do padrão de envelhecimento precisa do olhar de uma médica especialista."),
+    ("Preciso fazer procedimentos depois?",
+     "Não. Muitas pacientes saem apenas com o plano de skincare. Se um dia você decidir fazer algum procedimento, ele será indicado para preservar os seus traços."),
+]
+
+GUIA_LD = {
+    "@context": "https://schema.org", "@type": "Article",
+    "@id": SITE + "/leitura-facial/#guia",
+    "headline": "Leitura facial: as 10 dimensões do seu rosto",
+    "url": SITE + "/leitura-facial/", "inLanguage": "pt-BR",
+    "image": SITE + "/img/clarissa-olhar.jpg",
+    "author": MEDICA, "publisher": MEDICA, "about": {"@id": SITE + "/analise-facial/#metodo-essencia"},
+    "datePublished": "2026-12-09",
+}
+
+
+# ---------------------------------------------------------------- Página de links (bio do Instagram)
+def whats_ig(texto):
+    return whats("Olá, Dra. Clarissa! Vim pelo Instagram. " + texto)
+
+
+
+
+def pagina_links():
+    links = [
+        ("Método Essência® · análise facial", "Conheça o método e como funciona", "../analise-facial/", True),
+        ("Agendar o Método Essência®", "Online ou presencial, pelo WhatsApp",
+         whats_ig("Quero saber sobre o Método Essência (análise facial)."), True),
+        ("Consulta no Rio de Janeiro", "Barra da Tijuca, pelo WhatsApp",
+         whats_ig("Gostaria de agendar uma consulta no Rio de Janeiro (Barra da Tijuca)."), False),
+        ("São José dos Campos: lista de espera", "Atendimento a partir de fevereiro de 2027",
+         whats_ig("Gostaria de entrar na lista de espera de São José dos Campos."), False),
+        ("Guia: as 10 dimensões do seu rosto", "Leitura facial para fazer em frente ao espelho", "../leitura-facial/", False),
+        ("Avaliações das pacientes", "No Google", MAPS_AVALIACOES, False),
+        ("Blog", "Pele, cabelos e envelhecer bem", "../blog/", False),
+    ]
+    botoes = "".join(
+        f'<a class="lk{" lk-pri" if pri else ""}" href="{href}"'
+        + (' target="_blank" rel="noopener"' if href.startswith("http") else "")
+        + f'><b>{gb.e(t)}</b><small>{gb.e(s)}</small></a>'
+        for t, s, href, pri in links)
+    url = f"{SITE}/links/"
+    estilo = ('<style>.links{max-width:520px;margin:0 auto;padding:48px 22px 64px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}'
+              '.links img.foto{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:center 20%;border:3px solid var(--bg2)}'
+              '.links h1{font-size:34px}.links .lema{color:var(--soft);font-size:15px;margin-bottom:10px}'
+              '.lk{width:100%;display:flex;flex-direction:column;gap:2px;padding:16px 22px;border:1px solid var(--ink);border-radius:999px;transition:transform .25s,box-shadow .25s}'
+              '.lk:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(78,58,49,.14);color:var(--ink)}'
+              '.lk b{font-weight:500;font-size:16px}.lk small{font-size:12.5px;color:var(--soft)}'
+              '.lk-pri{background:var(--ink);color:var(--bg)!important}.lk-pri small{color:#E8D4C6}.lk-pri:hover{color:var(--bg)!important}'
+              '.links .rod{font-size:12.5px;color:var(--soft);margin-top:14px}</style>')
+    h = gb.head("Dra. Clarissa Caramez | Links", "Método Essência®, agendamento no Rio de Janeiro, lista de espera de São José dos Campos, guia de leitura facial e blog da Dra. Clarissa Caramez, dermatologista (RQE 21480).",
+                url, "clarissa-retrato.jpg", [breadcrumb("Links", url)], "../", "website")
+    h = h.replace('content="index, follow, max-image-preview:large, max-snippet:-1"', 'content="noindex, follow"')
+    h = h.replace("</head>", estilo + "</head>")
+    return h + f'''
+<main class="links">
+<img class="foto" src="../img/clarissa-retrato.jpg" alt="Dra. Clarissa Caramez" width="112" height="112">
+<h1>Dra. Clarissa Caramez</h1>
+<p class="lema">Dermatologista · RQE 21480<br>Membro Titular da SBD<br>Beleza, identidade e naturalidade</p>
+{botoes}
+<p class="rod"><a href="../">draclarissacaramez.com</a> · CRM-RJ 5281757-0</p>
+</main>
+</body></html>
+'''
 
 
 # ---------------------------------------------------------------- Rio de Janeiro (Barra da Tijuca)
@@ -395,6 +555,18 @@ def main():
             RIO_CORPO, RIO_FAQ, RIO_LD, WA_RIO,
             "Sua pele merece o olhar de uma especialista", "Agendar pelo WhatsApp",
             "Dermatologista no Rio de Janeiro"),
+        "leitura-facial": pagina(
+            "leitura-facial",
+            "Leitura Facial: as 10 Dimensões do Seu Rosto | Dra. Clarissa Caramez",
+            "Guia de leitura facial da dermatologista Dra. Clarissa Caramez (RQE 21480): as 10 dimensões do rosto, com uma pergunta para você se observar em frente ao espelho.",
+            "Leitura facial: as 10 dimensões do seu rosto",
+            "Guia gratuito · Método Essência®",
+            "O que o seu rosto comunica hoje? Conheça as 10 dimensões que a dermatologista observa e faça a sua primeira leitura em frente ao espelho.",
+            "clarissa-olhar.jpg", "Dra. Clarissa Caramez observando com atenção",
+            GUIA_CORPO, GUIA_FAQ, GUIA_LD, WA_GUIA,
+            "Quer a leitura completa do seu rosto?", "Conhecer o Método Essência®",
+            "Leitura facial: as 10 dimensões"),
+        "links": pagina_links(),
     }
     for slug, conteudo in paginas.items():
         os.makedirs(os.path.join(raiz, slug), exist_ok=True)
