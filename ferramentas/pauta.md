@@ -29,6 +29,7 @@
 - Rosácea: o rosto vermelho que piora no calor (publicado em 2026-12-07)
 - 📍 Manchas de sol no Vale do Paraíba: como clarear com segurança (publicado em 2026-12-09)
 - Flacidez no rosto: o que dá para fazer sem cirurgia (publicado em 2026-12-10)
+- Queda de cabelo no pós-parto: é normal? Quanto tempo dura (publicado em 2026-12-10)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -42,7 +43,7 @@
 9. ~~Rosácea: o rosto vermelho que piora no calor — Saúde da pele~~ ✅ publicado em 2026-12-07
 10. ~~📍 Pele oleosa no calor de São José dos Campos: como controlar sem agredir — Cuidados diários~~ ✅ publicado em 2026-12-06
 11. ~~Flacidez no rosto: o que dá para fazer sem cirurgia — Envelhecer bem~~ ✅ publicado em 2026-12-10
-12. Queda de cabelo no pós-parto: é normal? — Pele da mulher
+12. ~~Queda de cabelo no pós-parto: é normal? — Pele da mulher~~ ✅ publicado em 2026-12-10 como "Queda de cabelo no pós-parto: é normal? Quanto tempo dura"
 13. ~~📍 Manchas depois do verão no Vale do Paraíba: como clarear com segurança — Manchas~~ ✅ publicado em 2026-12-09 como "Manchas de sol no Vale do Paraíba: como clarear com segurança"
 14. Preenchimento com ácido hialurônico: resultado natural é possível? — Estética
 15. Leitura facial: o que o seu rosto comunica (Método Essência®) — Análise facial
