@@ -24,3 +24,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - bioestimulador-de-colageno-o-que-e-e-para-quem-e-indicado | stock_unsplash_CTh-R9OYRK8 | Alvin David (Unsplash) — capa clássica
 - rosacea-o-rosto-vermelho-que-piora-no-calor | stock_unsplash_1WlbWTo-a_A | The Cleveland Museum of Art (Unsplash) — Simon Verelst, Flores num vaso (c. 1669), domínio público — capa clássica
 - manchas-de-sol-no-vale-do-paraiba-como-clarear-com-seguranca | stock_unsplash_YVIKToXZ3o0 | Fabio Sangregorio (Unsplash) — colunas e capitéis de San Giorgio Maggiore (Veneza) sob feixes de sol — capa clássica
+- flacidez-no-rosto-o-que-da-para-fazer-sem-cirurgia | stock_unsplash_spcyXx6tpT8 | Moisés Fattel (Unsplash) — escultura clássica de mulher entre colunas, em luz dourada — capa clássica
