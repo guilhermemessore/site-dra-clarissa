@@ -31,6 +31,7 @@
 - Flacidez no rosto: o que dá para fazer sem cirurgia (publicado em 2026-12-10)
 - Queda de cabelo no pós-parto: é normal? Quanto tempo dura (publicado em 2026-12-10)
 - 📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer (publicado em 2026-12-11)
+- Preenchimento com ácido hialurônico: resultado natural é possível? (publicado em 2026-12-11)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -46,7 +47,7 @@
 11. ~~Flacidez no rosto: o que dá para fazer sem cirurgia — Envelhecer bem~~ ✅ publicado em 2026-12-10
 12. ~~Queda de cabelo no pós-parto: é normal? — Pele da mulher~~ ✅ publicado em 2026-12-10 como "Queda de cabelo no pós-parto: é normal? Quanto tempo dura"
 13. ~~📍 Manchas depois do verão no Vale do Paraíba: como clarear com segurança — Manchas~~ ✅ publicado em 2026-12-09 como "Manchas de sol no Vale do Paraíba: como clarear com segurança"
-14. Preenchimento com ácido hialurônico: resultado natural é possível? — Estética
+14. ~~Preenchimento com ácido hialurônico: resultado natural é possível? — Estética~~ ✅ publicado em 2026-12-11
 15. Leitura facial: o que o seu rosto comunica (Método Essência®) — Análise facial
 16. 📍 Queda de cabelo sazonal no outono: o que muda em quem vive no Vale — Cabelos
 17. Olheiras: tipos e o que pode ajudar — Envelhecer bem
