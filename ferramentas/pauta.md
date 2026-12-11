@@ -30,6 +30,7 @@
 - 📍 Manchas de sol no Vale do Paraíba: como clarear com segurança (publicado em 2026-12-09)
 - Flacidez no rosto: o que dá para fazer sem cirurgia (publicado em 2026-12-10)
 - Queda de cabelo no pós-parto: é normal? Quanto tempo dura (publicado em 2026-12-10)
+- 📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer (publicado em 2026-12-11)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -56,7 +57,7 @@
 22. 📍 Frio de Campos do Jordão: lábios, mãos e rosto ressecados — Cuidados diários
 23. Estrias: o que a ciência mostra sobre tratamento — Saúde da pele
 24. Pele na gestação: cuidados seguros e o que evitar — Pele da mulher
-25. 📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer — Prevenção
+25. ~~📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer — Prevenção~~ ✅ publicado em 2026-12-11
 26. Cicatrizes de acne: opções de tratamento — Acne
 27. Unhas fracas e quebradiças: causas e cuidados — Unhas
 28. 📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer — Câncer de pele

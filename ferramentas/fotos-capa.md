@@ -26,3 +26,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - manchas-de-sol-no-vale-do-paraiba-como-clarear-com-seguranca | stock_unsplash_YVIKToXZ3o0 | Fabio Sangregorio (Unsplash) — colunas e capitéis de San Giorgio Maggiore (Veneza) sob feixes de sol — capa clássica
 - flacidez-no-rosto-o-que-da-para-fazer-sem-cirurgia | stock_unsplash_spcyXx6tpT8 | Moisés Fattel (Unsplash) — escultura clássica de mulher entre colunas, em luz dourada — capa clássica
 - queda-de-cabelo-no-pos-parto-e-normal | stock_unsplash_GAqr70l9v_w | National Gallery of Art (Unsplash) — Auguste Renoir, Madame Monet e seu filho (1874), domínio público — capa clássica
+- check-up-anual-da-pele-em-sao-jose-dos-campos | stock_unsplash_WR-zgT4OvqE | National Gallery of Art (Unsplash) — John Singer Sargent, Nonchaloir (Repose) (1911), domínio público — capa clássica
