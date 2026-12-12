@@ -28,3 +28,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - queda-de-cabelo-no-pos-parto-e-normal | stock_unsplash_GAqr70l9v_w | National Gallery of Art (Unsplash) — Auguste Renoir, Madame Monet e seu filho (1874), domínio público — capa clássica
 - check-up-anual-da-pele-em-sao-jose-dos-campos | stock_unsplash_WR-zgT4OvqE | National Gallery of Art (Unsplash) — John Singer Sargent, Nonchaloir (Repose) (1911), domínio público — capa clássica
 - preenchimento-com-acido-hialuronico-resultado-natural | stock_unsplash_O5JtGuNCI6k | Gabriella Clare Marino (Unsplash) — cabeça de estátua de mármore de mulher serena (Roma), detalhe de olhos, nariz e lábios — capa clássica
+- leitura-facial-o-que-o-seu-rosto-comunica | stock_unsplash_WCIeqMA8XPw | Francesco Ungaro (Unsplash) — rosto de escultura clássica de pedra, olhos baixos, em luz dourada e claro-escuro — capa clássica
