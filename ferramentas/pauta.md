@@ -33,6 +33,7 @@
 - 📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer (publicado em 2026-12-11)
 - Preenchimento com ácido hialurônico: resultado natural é possível? (publicado em 2026-12-11)
 - Leitura facial: o que o seu rosto comunica (Método Essência®) (publicado em 2026-12-12)
+- 📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer (publicado em 2026-12-12)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -62,7 +63,7 @@
 25. ~~📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer — Prevenção~~ ✅ publicado em 2026-12-11
 26. Cicatrizes de acne: opções de tratamento — Acne
 27. Unhas fracas e quebradiças: causas e cuidados — Unhas
-28. 📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer — Câncer de pele
+28. ~~📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer — Câncer de pele~~ ✅ publicado em 2026-12-12
 29. Ultrassom microfocado: como funciona para flacidez — Estética
 30. Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar — Envelhecer bem
 31. 📍 Ceratose actínica: a lesão do sol em quem trabalha ao ar livre no Vale — Câncer de pele
