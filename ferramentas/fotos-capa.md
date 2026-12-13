@@ -30,3 +30,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - preenchimento-com-acido-hialuronico-resultado-natural | stock_unsplash_O5JtGuNCI6k | Gabriella Clare Marino (Unsplash) — cabeça de estátua de mármore de mulher serena (Roma), detalhe de olhos, nariz e lábios — capa clássica
 - leitura-facial-o-que-o-seu-rosto-comunica | stock_unsplash_WCIeqMA8XPw | Francesco Ungaro (Unsplash) — rosto de escultura clássica de pedra, olhos baixos, em luz dourada e claro-escuro — capa clássica
 - cancer-de-pele-no-vale-do-paraiba-tipos-mais-comuns | stock_unsplash_A53Q1n3Fu40 | George Pisarevsky (Unsplash) — escultura clássica de mulher com guirlandas de flores contra o céu claro — capa clássica
+- olheiras-tipos-e-o-que-pode-ajudar | stock_unsplash_nNEQpPZF8Ko | Sean Robertson (Unsplash) — detalhe do rosto do Davi de Michelangelo em mármore, olhar para o alto, preto e branco — capa clássica

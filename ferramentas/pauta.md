@@ -34,6 +34,7 @@
 - Preenchimento com ácido hialurônico: resultado natural é possível? (publicado em 2026-12-11)
 - Leitura facial: o que o seu rosto comunica (Método Essência®) (publicado em 2026-12-12)
 - 📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer (publicado em 2026-12-12)
+- Olheiras: tipos, causas e o que pode ajudar (publicado em 2026-12-13)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -52,7 +53,7 @@
 14. ~~Preenchimento com ácido hialurônico: resultado natural é possível? — Estética~~ ✅ publicado em 2026-12-11
 15. ~~Leitura facial: o que o seu rosto comunica (Método Essência®) — Análise facial~~ ✅ publicado em 2026-12-12
 16. 📍 Queda de cabelo sazonal no outono: o que muda em quem vive no Vale — Cabelos
-17. Olheiras: tipos e o que pode ajudar — Envelhecer bem
+17. ~~Olheiras: tipos e o que pode ajudar — Envelhecer bem~~ ✅ publicado em 2026-12-13 como "Olheiras: tipos, causas e o que pode ajudar"
 18. Skincare em 3 passos: a rotina mínima que funciona — Cuidados diários
 19. 📍 Dermatite e pele que coça no inverno seco de São José dos Campos — Cuidados diários
 20. Manchas nas mãos e no colo depois dos 40 — Manchas
