@@ -37,6 +37,7 @@
 - Olheiras: tipos, causas e o que pode ajudar (publicado em 2026-12-13)
 - Skincare em 3 passos: a rotina mínima que funciona (publicado em 2026-12-13)
 - 📍 Ceratose actínica no Vale do Paraíba: a lesão do sol que pede atenção (publicado em 2026-12-14)
+- Manchas nas mãos e no colo depois dos 40: o que são e como cuidar (publicado em 2026-12-14)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -58,7 +59,7 @@
 17. ~~Olheiras: tipos e o que pode ajudar — Envelhecer bem~~ ✅ publicado em 2026-12-13 como "Olheiras: tipos, causas e o que pode ajudar"
 18. ~~Skincare em 3 passos: a rotina mínima que funciona — Cuidados diários~~ ✅ publicado em 2026-12-13
 19. 📍 Dermatite e pele que coça no inverno seco de São José dos Campos — Cuidados diários
-20. Manchas nas mãos e no colo depois dos 40 — Manchas
+20. ~~Manchas nas mãos e no colo depois dos 40 — Manchas~~ ✅ publicado em 2026-12-14 como "Manchas nas mãos e no colo depois dos 40: o que são e como cuidar"
 21. Os terços da face e o seu ponto de maior expressão — Análise facial
 22. 📍 Frio de Campos do Jordão: lábios, mãos e rosto ressecados — Cuidados diários
 23. Estrias: o que a ciência mostra sobre tratamento — Saúde da pele

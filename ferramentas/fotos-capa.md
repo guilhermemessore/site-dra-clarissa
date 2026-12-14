@@ -33,3 +33,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - olheiras-tipos-e-o-que-pode-ajudar | stock_unsplash_nNEQpPZF8Ko | Sean Robertson (Unsplash) — detalhe do rosto do Davi de Michelangelo em mármore, olhar para o alto, preto e branco — capa clássica
 - skincare-em-3-passos-rotina-minima | stock_unsplash_stPrN8CN9-o | Xnm Wu (Unsplash) — fonte clássica de pedra esculpida em jardim com rosas brancas — capa clássica
 - ceratose-actinica-no-vale-do-paraiba | stock_unsplash_XbbsZKaxosE | Victoria Prymak (Unsplash) — colunata com capitéis coríntios em luz dourada — capa clássica
+- manchas-nas-maos-e-no-colo-depois-dos-40 | stock_unsplash_mpL3pDurfGY | diego fabra (Unsplash) — mão de escultura em mármore branco pousada sobre o ombro — capa clássica
