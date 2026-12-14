@@ -32,3 +32,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - cancer-de-pele-no-vale-do-paraiba-tipos-mais-comuns | stock_unsplash_A53Q1n3Fu40 | George Pisarevsky (Unsplash) — escultura clássica de mulher com guirlandas de flores contra o céu claro — capa clássica
 - olheiras-tipos-e-o-que-pode-ajudar | stock_unsplash_nNEQpPZF8Ko | Sean Robertson (Unsplash) — detalhe do rosto do Davi de Michelangelo em mármore, olhar para o alto, preto e branco — capa clássica
 - skincare-em-3-passos-rotina-minima | stock_unsplash_stPrN8CN9-o | Xnm Wu (Unsplash) — fonte clássica de pedra esculpida em jardim com rosas brancas — capa clássica
+- ceratose-actinica-no-vale-do-paraiba | stock_unsplash_XbbsZKaxosE | Victoria Prymak (Unsplash) — colunata com capitéis coríntios em luz dourada — capa clássica

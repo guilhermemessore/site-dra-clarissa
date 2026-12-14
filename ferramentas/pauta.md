@@ -36,6 +36,7 @@
 - 📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer (publicado em 2026-12-12)
 - Olheiras: tipos, causas e o que pode ajudar (publicado em 2026-12-13)
 - Skincare em 3 passos: a rotina mínima que funciona (publicado em 2026-12-13)
+- 📍 Ceratose actínica no Vale do Paraíba: a lesão do sol que pede atenção (publicado em 2026-12-14)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -68,7 +69,7 @@
 28. ~~📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer — Câncer de pele~~ ✅ publicado em 2026-12-12
 29. Ultrassom microfocado: como funciona para flacidez — Estética
 30. Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar — Envelhecer bem
-31. 📍 Ceratose actínica: a lesão do sol em quem trabalha ao ar livre no Vale — Câncer de pele
+31. ~~📍 Ceratose actínica: a lesão do sol em quem trabalha ao ar livre no Vale — Câncer de pele~~ ✅ publicado em 2026-12-14 como "Ceratose actínica no Vale do Paraíba: a lesão do sol que pede atenção"
 32. Skinbooster: hidratação profunda da pele, para quem é indicado — Estética
 33. Cabelos e hormônios: tireoide, anticoncepcional e menopausa — Cabelos
 34. 📍 Pele sensível e poluição urbana em São José dos Campos: rotina sem irritação — Cuidados diários
