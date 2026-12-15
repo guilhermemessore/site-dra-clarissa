@@ -34,3 +34,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - skincare-em-3-passos-rotina-minima | stock_unsplash_stPrN8CN9-o | Xnm Wu (Unsplash) — fonte clássica de pedra esculpida em jardim com rosas brancas — capa clássica
 - ceratose-actinica-no-vale-do-paraiba | stock_unsplash_XbbsZKaxosE | Victoria Prymak (Unsplash) — colunata com capitéis coríntios em luz dourada — capa clássica
 - manchas-nas-maos-e-no-colo-depois-dos-40 | stock_unsplash_mpL3pDurfGY | diego fabra (Unsplash) — mão de escultura em mármore branco pousada sobre o ombro — capa clássica
+- os-tercos-da-face-e-o-seu-ponto-de-maior-expressao | stock_unsplash_K1-IHQqcnNQ | Everson Vansoski (Unsplash) — busto de mármore de mulher com coroa de louros, de frente, sob luz do sol — capa clássica
