@@ -37,3 +37,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - os-tercos-da-face-e-o-seu-ponto-de-maior-expressao | stock_unsplash_K1-IHQqcnNQ | Everson Vansoski (Unsplash) — busto de mármore de mulher com coroa de louros, de frente, sob luz do sol — capa clássica
 - pele-sensivel-e-poluicao-urbana-em-sao-jose-dos-campos | stock_unsplash_35TdLCRGL3k | Alina Makhatyrova (Unsplash) — escultura clássica de mulher de olhar baixo com a mão sobre o ombro — capa clássica
 - estrias-o-que-a-ciencia-mostra-sobre-tratamento | stock_unsplash_jZD2xb4QEAg | Alvin David (Unsplash) — detalhe de estátua de mármore com a mão segurando manto drapeado, luz dourada — capa clássica
+- pele-na-gestacao-cuidados-seguros-e-o-que-evitar | stock_unsplash_jTo0Nwnm24w | Birmingham Museums Trust (Unsplash) — John Singer Sargent, Simplon: Mrs Barnard and her Daughter Dorothy (1905-1915), domínio público — capa clássica

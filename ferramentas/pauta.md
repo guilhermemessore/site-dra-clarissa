@@ -41,6 +41,7 @@
 - Os terços da face e o seu ponto de maior expressão (publicado em 2026-12-15)
 - 📍 Pele sensível e poluição em São José dos Campos: rotina sem irritação (publicado em 2026-12-15)
 - Estrias: o que a ciência mostra sobre tratamento (publicado em 2026-12-16)
+- Pele na gestação: cuidados seguros e o que evitar (publicado em 2026-12-16)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -66,7 +67,7 @@
 21. ~~Os terços da face e o seu ponto de maior expressão — Análise facial~~ ✅ publicado em 2026-12-15
 22. 📍 Frio de Campos do Jordão: lábios, mãos e rosto ressecados — Cuidados diários
 23. ~~Estrias: o que a ciência mostra sobre tratamento — Saúde da pele~~ ✅ publicado em 2026-12-16
-24. Pele na gestação: cuidados seguros e o que evitar — Pele da mulher
+24. ~~Pele na gestação: cuidados seguros e o que evitar — Pele da mulher~~ ✅ publicado em 2026-12-16
 25. ~~📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer — Prevenção~~ ✅ publicado em 2026-12-11
 26. Cicatrizes de acne: opções de tratamento — Acne
 27. Unhas fracas e quebradiças: causas e cuidados — Unhas
