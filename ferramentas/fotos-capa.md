@@ -38,3 +38,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - pele-sensivel-e-poluicao-urbana-em-sao-jose-dos-campos | stock_unsplash_35TdLCRGL3k | Alina Makhatyrova (Unsplash) — escultura clássica de mulher de olhar baixo com a mão sobre o ombro — capa clássica
 - estrias-o-que-a-ciencia-mostra-sobre-tratamento | stock_unsplash_jZD2xb4QEAg | Alvin David (Unsplash) — detalhe de estátua de mármore com a mão segurando manto drapeado, luz dourada — capa clássica
 - pele-na-gestacao-cuidados-seguros-e-o-que-evitar | stock_unsplash_jTo0Nwnm24w | Birmingham Museums Trust (Unsplash) — John Singer Sargent, Simplon: Mrs Barnard and her Daughter Dorothy (1905-1915), domínio público — capa clássica
+- pano-branco-depois-da-praia-no-litoral-norte-pitiriase-versicolor | stock_unsplash_DQ2PjAcSlic | Tom Macret (Unsplash) — balaustrada de pedra clássica diante do mar calmo, céu limpo — capa clássica

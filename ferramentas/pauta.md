@@ -42,6 +42,7 @@
 - 📍 Pele sensível e poluição em São José dos Campos: rotina sem irritação (publicado em 2026-12-15)
 - Estrias: o que a ciência mostra sobre tratamento (publicado em 2026-12-16)
 - Pele na gestação: cuidados seguros e o que evitar (publicado em 2026-12-16)
+- 📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor (publicado em 2026-12-17)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -83,3 +84,9 @@
 37. Urticária: por que surgem as placas que coçam — Doenças da pele
 38. Vitiligo: informação sem preconceito — Doenças da pele
 39. Por que escolher uma dermatologista com RQE — Saúde da pele
+40. ~~📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor — Saúde da pele~~ ✅ publicado em 2026-12-17
+41. 📍 Brotoeja e assaduras no calor de São José dos Campos — Cuidados diários
+42. Queimadura de sol: o que fazer nas primeiras horas — Prevenção
+43. 📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas
+44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
+45. 📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos
