@@ -44,6 +44,7 @@
 - Pele na gestação: cuidados seguros e o que evitar (publicado em 2026-12-16)
 - 📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor (publicado em 2026-12-17)
 - Cicatrizes de acne: opções de tratamento (publicado em 2026-12-17)
+- Unhas fracas e quebradiças: causas e cuidados (publicado em 2026-12-18)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -72,7 +73,7 @@
 24. ~~Pele na gestação: cuidados seguros e o que evitar — Pele da mulher~~ ✅ publicado em 2026-12-16
 25. ~~📍 Check-up anual da pele em São José dos Campos e região: como é e por que fazer — Prevenção~~ ✅ publicado em 2026-12-11
 26. ~~Cicatrizes de acne: opções de tratamento — Acne~~ ✅ publicado em 2026-12-17
-27. Unhas fracas e quebradiças: causas e cuidados — Unhas
+27. ~~Unhas fracas e quebradiças: causas e cuidados — Unhas~~ ✅ publicado em 2026-12-18
 28. ~~📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer — Câncer de pele~~ ✅ publicado em 2026-12-12
 29. Ultrassom microfocado: como funciona para flacidez — Estética
 30. Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar — Envelhecer bem
