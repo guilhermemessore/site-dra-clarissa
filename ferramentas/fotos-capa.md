@@ -41,3 +41,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - pano-branco-depois-da-praia-no-litoral-norte-pitiriase-versicolor | stock_unsplash_DQ2PjAcSlic | Tom Macret (Unsplash) — balaustrada de pedra clássica diante do mar calmo, céu limpo — capa clássica
 - cicatrizes-de-acne-opcoes-de-tratamento | stock_unsplash_OK7GYcRrIWA | Leo Shang (Unsplash) — busto clássico de perfil com luz lateral em claro-escuro — capa clássica
 - unhas-fracas-e-quebradicas-causas-e-cuidados | stock_unsplash_H97eQ2D1oJM | Wyxina Tresse (Unsplash) — rosa cor-de-rosa e rosas brancas em claro-escuro — capa clássica
+- brotoeja-e-assaduras-no-calor-de-sao-jose-dos-campos | stock_unsplash_OHNyLFI1jzc | Manuel Torres Garcia (Unsplash) — fonte clássica dos Jardins Reais de Aranjuez sob céu de tempestade com raios de sol — capa clássica

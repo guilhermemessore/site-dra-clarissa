@@ -45,6 +45,7 @@
 - 📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor (publicado em 2026-12-17)
 - Cicatrizes de acne: opções de tratamento (publicado em 2026-12-17)
 - Unhas fracas e quebradiças: causas e cuidados (publicado em 2026-12-18)
+- 📍 Brotoeja e assaduras no calor de São José dos Campos (publicado em 2026-12-18)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -87,7 +88,7 @@
 38. Vitiligo: informação sem preconceito — Doenças da pele
 39. Por que escolher uma dermatologista com RQE — Saúde da pele
 40. ~~📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor — Saúde da pele~~ ✅ publicado em 2026-12-17
-41. 📍 Brotoeja e assaduras no calor de São José dos Campos — Cuidados diários
+41. ~~📍 Brotoeja e assaduras no calor de São José dos Campos — Cuidados diários~~ ✅ publicado em 2026-12-18
 42. Queimadura de sol: o que fazer nas primeiras horas — Prevenção
 43. 📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas
 44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
