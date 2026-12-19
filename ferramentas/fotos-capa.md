@@ -43,3 +43,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - unhas-fracas-e-quebradicas-causas-e-cuidados | stock_unsplash_H97eQ2D1oJM | Wyxina Tresse (Unsplash) — rosa cor-de-rosa e rosas brancas em claro-escuro — capa clássica
 - brotoeja-e-assaduras-no-calor-de-sao-jose-dos-campos | stock_unsplash_OHNyLFI1jzc | Manuel Torres Garcia (Unsplash) — fonte clássica dos Jardins Reais de Aranjuez sob céu de tempestade com raios de sol — capa clássica
 - ultrassom-microfocado-como-funciona-para-flacidez | stock_unsplash_XUvAnAsyuPo | fan yang (Unsplash) — busto clássico de mármore de mulher, luz quente de museu — capa clássica
+- rejuvenescer-sem-deixar-de-se-reconhecer-naturalidade | stock_unsplash_kQHVLwxeo1w | Daniele Franchi (Unsplash) — Canova, Herma da Vestal Túcia (1818), mármore, Museu Calouste Gulbenkian — capa clássica
