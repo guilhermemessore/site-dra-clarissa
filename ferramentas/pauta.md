@@ -46,6 +46,7 @@
 - Cicatrizes de acne: opções de tratamento (publicado em 2026-12-17)
 - Unhas fracas e quebradiças: causas e cuidados (publicado em 2026-12-18)
 - 📍 Brotoeja e assaduras no calor de São José dos Campos (publicado em 2026-12-18)
+- Ultrassom microfocado: como funciona para flacidez (publicado em 2026-12-19)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -76,7 +77,7 @@
 26. ~~Cicatrizes de acne: opções de tratamento — Acne~~ ✅ publicado em 2026-12-17
 27. ~~Unhas fracas e quebradiças: causas e cuidados — Unhas~~ ✅ publicado em 2026-12-18
 28. ~~📍 Câncer de pele no Vale do Paraíba: os tipos mais comuns e como reconhecer — Câncer de pele~~ ✅ publicado em 2026-12-12
-29. Ultrassom microfocado: como funciona para flacidez — Estética
+29. ~~Ultrassom microfocado: como funciona para flacidez — Estética~~ ✅ publicado em 2026-12-19
 30. Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar — Envelhecer bem
 31. ~~📍 Ceratose actínica: a lesão do sol em quem trabalha ao ar livre no Vale — Câncer de pele~~ ✅ publicado em 2026-12-14 como "Ceratose actínica no Vale do Paraíba: a lesão do sol que pede atenção"
 32. Skinbooster: hidratação profunda da pele, para quem é indicado — Estética
