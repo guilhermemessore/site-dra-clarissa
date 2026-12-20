@@ -45,3 +45,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - ultrassom-microfocado-como-funciona-para-flacidez | stock_unsplash_XUvAnAsyuPo | fan yang (Unsplash) — busto clássico de mármore de mulher, luz quente de museu — capa clássica
 - rejuvenescer-sem-deixar-de-se-reconhecer-naturalidade | stock_unsplash_kQHVLwxeo1w | Daniele Franchi (Unsplash) — Canova, Herma da Vestal Túcia (1818), mármore, Museu Calouste Gulbenkian — capa clássica
 - mancha-de-limao-na-praia-fitofotodermatose-ubatuba-caraguatatuba | stock_unsplash_ZWquSR1qw-I | Ahmet Yüksek (Unsplash) — limões num cesto de palha em claro-escuro, Costa Amalfitana — capa clássica
+- skinbooster-hidratacao-profunda-da-pele-para-quem-e-indicado | stock_unsplash_icQp3BUHK5s | Daniel Begel (Unsplash) — fonte clássica com jatos de água na luz dourada — capa clássica
