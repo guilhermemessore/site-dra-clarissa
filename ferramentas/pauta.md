@@ -48,6 +48,7 @@
 - 📍 Brotoeja e assaduras no calor de São José dos Campos (publicado em 2026-12-18)
 - Ultrassom microfocado: como funciona para flacidez (publicado em 2026-12-19)
 - Rejuvenescer sem deixar de se reconhecer: naturalidade em primeiro lugar (publicado em 2026-12-19)
+- 📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba (publicado em 2026-12-20)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -92,6 +93,6 @@
 40. ~~📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor — Saúde da pele~~ ✅ publicado em 2026-12-17
 41. ~~📍 Brotoeja e assaduras no calor de São José dos Campos — Cuidados diários~~ ✅ publicado em 2026-12-18
 42. Queimadura de sol: o que fazer nas primeiras horas — Prevenção
-43. 📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas
+43. ~~📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas~~ ✅ publicado em 2026-12-20
 44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
 45. 📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos
