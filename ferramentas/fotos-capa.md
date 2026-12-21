@@ -46,3 +46,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - rejuvenescer-sem-deixar-de-se-reconhecer-naturalidade | stock_unsplash_kQHVLwxeo1w | Daniele Franchi (Unsplash) — Canova, Herma da Vestal Túcia (1818), mármore, Museu Calouste Gulbenkian — capa clássica
 - mancha-de-limao-na-praia-fitofotodermatose-ubatuba-caraguatatuba | stock_unsplash_ZWquSR1qw-I | Ahmet Yüksek (Unsplash) — limões num cesto de palha em claro-escuro, Costa Amalfitana — capa clássica
 - skinbooster-hidratacao-profunda-da-pele-para-quem-e-indicado | stock_unsplash_icQp3BUHK5s | Daniel Begel (Unsplash) — fonte clássica com jatos de água na luz dourada — capa clássica
+- cabelos-e-hormonios-tireoide-anticoncepcional-e-menopausa | stock_unsplash_ZR8WQ5fDbo8 | Clarence E. Hsu (Unsplash) — escultura clássica de mármore com drapeado e cornucópia, claro-escuro — capa clássica
