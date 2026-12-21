@@ -47,3 +47,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - mancha-de-limao-na-praia-fitofotodermatose-ubatuba-caraguatatuba | stock_unsplash_ZWquSR1qw-I | Ahmet Yüksek (Unsplash) — limões num cesto de palha em claro-escuro, Costa Amalfitana — capa clássica
 - skinbooster-hidratacao-profunda-da-pele-para-quem-e-indicado | stock_unsplash_icQp3BUHK5s | Daniel Begel (Unsplash) — fonte clássica com jatos de água na luz dourada — capa clássica
 - cabelos-e-hormonios-tireoide-anticoncepcional-e-menopausa | stock_unsplash_ZR8WQ5fDbo8 | Clarence E. Hsu (Unsplash) — escultura clássica de mármore com drapeado e cornucópia, claro-escuro — capa clássica
+- cabelo-no-verao-sol-mar-e-piscina-entre-o-vale-e-o-litoral | stock_unsplash_OOsBauAknWk | Xinyi Wen (Unsplash) — busto de mármore com cabelos cacheados esculpidos na luz do sol, fundo verde-escuro — capa clássica

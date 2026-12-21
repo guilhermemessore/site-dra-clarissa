@@ -51,6 +51,7 @@
 - 📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba (publicado em 2026-12-20)
 - Skinbooster: hidratação profunda da pele, para quem é indicado (publicado em 2026-12-20)
 - Cabelos e hormônios: tireoide, anticoncepcional e menopausa (publicado em 2026-12-21)
+- 📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral (publicado em 2026-12-21)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -97,4 +98,4 @@
 42. Queimadura de sol: o que fazer nas primeiras horas — Prevenção
 43. ~~📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas~~ ✅ publicado em 2026-12-20
 44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
-45. 📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos
+45. ~~📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos~~ ✅ publicado em 2026-12-21
