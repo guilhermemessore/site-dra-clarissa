@@ -53,6 +53,7 @@
 - Cabelos e hormônios: tireoide, anticoncepcional e menopausa (publicado em 2026-12-21)
 - 📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral (publicado em 2026-12-21)
 - Micose de unha: por que volta e como tratar (publicado em 2026-12-22)
+- Psoríase: muito além da pele (publicado em 2026-12-22)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -90,7 +91,7 @@
 33. ~~Cabelos e hormônios: tireoide, anticoncepcional e menopausa — Cabelos~~ ✅ publicado em 2026-12-21
 34. ~~📍 Pele sensível e poluição urbana em São José dos Campos: rotina sem irritação — Cuidados diários~~ ✅ publicado em 2026-12-15 como "Pele sensível e poluição em São José dos Campos: rotina sem irritação"
 35. ~~Micose de unha: por que volta e como tratar — Unhas~~ ✅ publicado em 2026-12-22
-36. Psoríase: muito além da pele — Doenças da pele
+36. ~~Psoríase: muito além da pele — Doenças da pele~~ ✅ publicado em 2026-12-22
 37. Urticária: por que surgem as placas que coçam — Doenças da pele
 38. Vitiligo: informação sem preconceito — Doenças da pele
 39. Por que escolher uma dermatologista com RQE — Saúde da pele
@@ -100,3 +101,23 @@
 43. ~~📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas~~ ✅ publicado em 2026-12-20
 44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
 45. ~~📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos~~ ✅ publicado em 2026-12-21
+46. 📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar — Cuidados diários
+47. Peeling químico: tipos, indicações e cuidados — Estética
+48. Melasma na gravidez: o que pode e o que evitar — Pele da mulher
+49. 📍 Calor, suor e acne no corpo: costas e colo no verão de São José dos Campos — Acne
+50. Pescoço e colo: os primeiros sinais de envelhecimento e como cuidar — Envelhecer bem
+51. Vitamina C no rosto: para que serve e como usar — Cuidados diários
+52. 📍 Volta às aulas e à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias — Cuidados diários
+53. Dermatite seborreica: caspa, vermelhidão e coceira no rosto — Saúde da pele
+54. Harmonia facial: quando menos é mais (Método Essência®) — Análise facial
+55. 📍 Outono no Vale do Paraíba: o momento certo para tratar as manchas do verão — Manchas
+56. Retinol: como começar sem irritar a pele — Cuidados diários
+57. Ceratose pilosa: as bolinhas nos braços que não são espinhas — Saúde da pele
+58. 📍 Inverno em Campos do Jordão: rosácea e vermelhidão no frio — Saúde da pele
+59. Lábios: ressecamento, manchas e envelhecimento — Envelhecer bem
+60. Alopecia areata: quando o cabelo cai em placas — Cabelos
+61. 📍 Pele seca no inverno de Jacareí e Caçapava: banho, hidratante e coceira — Cuidados diários
+62. Pintas que mudam: por que fazer o mapeamento corporal — Câncer de pele
+63. Fios brancos precoces: o que a ciência sabe — Cabelos
+64. 📍 Primavera no Vale do Paraíba: alergias de pele, pólen e dermatite de contato — Saúde da pele
+65. O que o seu rosto revela sobre o cansaço: leitura facial e hábitos (Método Essência®) — Análise facial

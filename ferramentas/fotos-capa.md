@@ -49,3 +49,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - cabelos-e-hormonios-tireoide-anticoncepcional-e-menopausa | stock_unsplash_ZR8WQ5fDbo8 | Clarence E. Hsu (Unsplash) — escultura clássica de mármore com drapeado e cornucópia, claro-escuro — capa clássica
 - cabelo-no-verao-sol-mar-e-piscina-entre-o-vale-e-o-litoral | stock_unsplash_OOsBauAknWk | Xinyi Wen (Unsplash) — busto de mármore com cabelos cacheados esculpidos na luz do sol, fundo verde-escuro — capa clássica
 - micose-de-unha-por-que-volta-e-como-tratar | stock_unsplash_mj2ryvmpp4A | Maria Lupan (Unsplash) — pés de escultura de mármore sobre base com voluta jônica e ornamentos entalhados — capa clássica
+- psoriase-muito-alem-da-pele | stock_unsplash_L4WTXYMdgFI | Karly Jones (Unsplash) — busto clássico de mármore de olhar sereno, fundo quente desfocado — capa clássica
