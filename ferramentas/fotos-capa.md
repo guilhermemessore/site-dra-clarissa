@@ -50,3 +50,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - cabelo-no-verao-sol-mar-e-piscina-entre-o-vale-e-o-litoral | stock_unsplash_OOsBauAknWk | Xinyi Wen (Unsplash) — busto de mármore com cabelos cacheados esculpidos na luz do sol, fundo verde-escuro — capa clássica
 - micose-de-unha-por-que-volta-e-como-tratar | stock_unsplash_mj2ryvmpp4A | Maria Lupan (Unsplash) — pés de escultura de mármore sobre base com voluta jônica e ornamentos entalhados — capa clássica
 - psoriase-muito-alem-da-pele | stock_unsplash_L4WTXYMdgFI | Karly Jones (Unsplash) — busto clássico de mármore de olhar sereno, fundo quente desfocado — capa clássica
+- picadas-de-insetos-e-borrachudos-no-litoral-norte | stock_unsplash_XIMXY5-fK4E | Nikita Palenov (Unsplash) — busto de mármore de jovem sobre pedestal diante de mata verde sombreada — capa clássica

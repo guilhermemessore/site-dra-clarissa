@@ -54,6 +54,7 @@
 - 📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral (publicado em 2026-12-21)
 - Micose de unha: por que volta e como tratar (publicado em 2026-12-22)
 - Psoríase: muito além da pele (publicado em 2026-12-22)
+- 📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar (publicado em 2026-12-23)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -101,7 +102,7 @@
 43. ~~📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas~~ ✅ publicado em 2026-12-20
 44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
 45. ~~📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos~~ ✅ publicado em 2026-12-21
-46. 📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar — Cuidados diários
+46. ~~📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar — Cuidados diários~~ ✅ publicado em 2026-12-23
 47. Peeling químico: tipos, indicações e cuidados — Estética
 48. Melasma na gravidez: o que pode e o que evitar — Pele da mulher
 49. 📍 Calor, suor e acne no corpo: costas e colo no verão de São José dos Campos — Acne
