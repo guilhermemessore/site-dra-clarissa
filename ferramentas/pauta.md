@@ -55,6 +55,7 @@
 - Micose de unha: por que volta e como tratar (publicado em 2026-12-22)
 - Psoríase: muito além da pele (publicado em 2026-12-22)
 - 📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar (publicado em 2026-12-23)
+- Urticária: por que surgem as placas que coçam (publicado em 2026-12-23)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -93,7 +94,7 @@
 34. ~~📍 Pele sensível e poluição urbana em São José dos Campos: rotina sem irritação — Cuidados diários~~ ✅ publicado em 2026-12-15 como "Pele sensível e poluição em São José dos Campos: rotina sem irritação"
 35. ~~Micose de unha: por que volta e como tratar — Unhas~~ ✅ publicado em 2026-12-22
 36. ~~Psoríase: muito além da pele — Doenças da pele~~ ✅ publicado em 2026-12-22
-37. Urticária: por que surgem as placas que coçam — Doenças da pele
+37. ~~Urticária: por que surgem as placas que coçam — Doenças da pele~~ ✅ publicado em 2026-12-23
 38. Vitiligo: informação sem preconceito — Doenças da pele
 39. Por que escolher uma dermatologista com RQE — Saúde da pele
 40. ~~📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor — Saúde da pele~~ ✅ publicado em 2026-12-17

@@ -51,3 +51,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - micose-de-unha-por-que-volta-e-como-tratar | stock_unsplash_mj2ryvmpp4A | Maria Lupan (Unsplash) — pés de escultura de mármore sobre base com voluta jônica e ornamentos entalhados — capa clássica
 - psoriase-muito-alem-da-pele | stock_unsplash_L4WTXYMdgFI | Karly Jones (Unsplash) — busto clássico de mármore de olhar sereno, fundo quente desfocado — capa clássica
 - picadas-de-insetos-e-borrachudos-no-litoral-norte | stock_unsplash_XIMXY5-fK4E | Nikita Palenov (Unsplash) — busto de mármore de jovem sobre pedestal diante de mata verde sombreada — capa clássica
+- urticaria-por-que-surgem-as-placas-que-cocam | stock_unsplash_LRSb6LNFW1g | The Metropolitan Museum of Art (Unsplash) — Rosas em uma tigela, Henri Fantin-Latour, 1883 (domínio público) — capa clássica
