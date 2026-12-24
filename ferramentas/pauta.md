@@ -57,6 +57,7 @@
 - 📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar (publicado em 2026-12-23)
 - Urticária: por que surgem as placas que coçam (publicado em 2026-12-23)
 - Vitiligo: informação sem preconceito (publicado em 2026-12-24)
+- 📍 Acne no corpo no verão de São José dos Campos: costas e colo (publicado em 2026-12-24)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -107,7 +108,7 @@
 46. ~~📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar — Cuidados diários~~ ✅ publicado em 2026-12-23
 47. Peeling químico: tipos, indicações e cuidados — Estética
 48. Melasma na gravidez: o que pode e o que evitar — Pele da mulher
-49. 📍 Calor, suor e acne no corpo: costas e colo no verão de São José dos Campos — Acne
+49. ~~📍 Calor, suor e acne no corpo: costas e colo no verão de São José dos Campos — Acne~~ ✅ publicado em 2026-12-24
 50. Pescoço e colo: os primeiros sinais de envelhecimento e como cuidar — Envelhecer bem
 51. Vitamina C no rosto: para que serve e como usar — Cuidados diários
 52. 📍 Volta às aulas e à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias — Cuidados diários

@@ -53,3 +53,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - picadas-de-insetos-e-borrachudos-no-litoral-norte | stock_unsplash_XIMXY5-fK4E | Nikita Palenov (Unsplash) — busto de mármore de jovem sobre pedestal diante de mata verde sombreada — capa clássica
 - urticaria-por-que-surgem-as-placas-que-cocam | stock_unsplash_LRSb6LNFW1g | The Metropolitan Museum of Art (Unsplash) — Rosas em uma tigela, Henri Fantin-Latour, 1883 (domínio público) — capa clássica
 - vitiligo-informacao-sem-preconceito | stock_unsplash_RBfBcnu1TIc | Darius (Unsplash) — busto romano de mármore com manto, luz lateral contra fundo negro — capa clássica
+- acne-no-corpo-no-verao-de-sao-jose-dos-campos-costas-e-colo | stock_unsplash_RG6OsyCl8do | Judith Frietsch (Unsplash) — bacia de fonte clássica de pedra esculpida, água em ondas sob luz dourada — capa clássica
