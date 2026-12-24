@@ -56,6 +56,7 @@
 - Psoríase: muito além da pele (publicado em 2026-12-22)
 - 📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar (publicado em 2026-12-23)
 - Urticária: por que surgem as placas que coçam (publicado em 2026-12-23)
+- Vitiligo: informação sem preconceito (publicado em 2026-12-24)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -95,7 +96,7 @@
 35. ~~Micose de unha: por que volta e como tratar — Unhas~~ ✅ publicado em 2026-12-22
 36. ~~Psoríase: muito além da pele — Doenças da pele~~ ✅ publicado em 2026-12-22
 37. ~~Urticária: por que surgem as placas que coçam — Doenças da pele~~ ✅ publicado em 2026-12-23
-38. Vitiligo: informação sem preconceito — Doenças da pele
+38. ~~Vitiligo: informação sem preconceito — Doenças da pele~~ ✅ publicado em 2026-12-24
 39. Por que escolher uma dermatologista com RQE — Saúde da pele
 40. ~~📍 Pano branco depois da praia no Litoral Norte: o que é a pitiríase versicolor — Saúde da pele~~ ✅ publicado em 2026-12-17
 41. ~~📍 Brotoeja e assaduras no calor de São José dos Campos — Cuidados diários~~ ✅ publicado em 2026-12-18
