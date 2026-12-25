@@ -55,3 +55,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - vitiligo-informacao-sem-preconceito | stock_unsplash_RBfBcnu1TIc | Darius (Unsplash) — busto romano de mármore com manto, luz lateral contra fundo negro — capa clássica
 - acne-no-corpo-no-verao-de-sao-jose-dos-campos-costas-e-colo | stock_unsplash_RG6OsyCl8do | Judith Frietsch (Unsplash) — bacia de fonte clássica de pedra esculpida, água em ondas sob luz dourada — capa clássica
 - por-que-escolher-uma-dermatologista-com-rqe | stock_unsplash_rdyRT8qIlKM | Christian Thöni (Unsplash) — colunata da Stoa de Átalo, Atenas, em luz dourada de fim de tarde — capa clássica
+- queimadura-de-sol-o-que-fazer-nas-primeiras-horas | stock_unsplash_zvP_adDi4Ns | Alberto Domingo Carreiro (Unsplash) — Templo de Poseidon no Cabo Súnio ao pôr do sol — capa clássica
