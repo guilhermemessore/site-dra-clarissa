@@ -61,6 +61,7 @@
 - Por que escolher uma dermatologista com RQE (publicado em 2026-12-25)
 - Queimadura de sol: o que fazer nas primeiras horas (publicado em 2026-12-25)
 - 📍 Volta à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias (publicado em 2026-12-26)
+- Hiperidrose: quando o suor atrapalha a rotina (publicado em 2026-12-26)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -106,7 +107,7 @@
 41. ~~📍 Brotoeja e assaduras no calor de São José dos Campos — Cuidados diários~~ ✅ publicado em 2026-12-18
 42. ~~Queimadura de sol: o que fazer nas primeiras horas — Prevenção~~ ✅ publicado em 2026-12-25
 43. ~~📍 Mancha de limão na praia: a fitofotodermatose em Ubatuba e Caraguatatuba — Manchas~~ ✅ publicado em 2026-12-20
-44. Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele
+44. ~~Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele~~ ✅ publicado em 2026-12-26
 45. ~~📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos~~ ✅ publicado em 2026-12-21
 46. ~~📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar — Cuidados diários~~ ✅ publicado em 2026-12-23
 47. Peeling químico: tipos, indicações e cuidados — Estética

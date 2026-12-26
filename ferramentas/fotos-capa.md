@@ -57,3 +57,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - por-que-escolher-uma-dermatologista-com-rqe | stock_unsplash_rdyRT8qIlKM | Christian Thöni (Unsplash) — colunata da Stoa de Átalo, Atenas, em luz dourada de fim de tarde — capa clássica
 - queimadura-de-sol-o-que-fazer-nas-primeiras-horas | stock_unsplash_zvP_adDi4Ns | Alberto Domingo Carreiro (Unsplash) — Templo de Poseidon no Cabo Súnio ao pôr do sol — capa clássica
 - volta-a-rotina-em-taubate-e-jacarei-skincare-depois-das-ferias | stock_unsplash_861qyu-9FuE | Coralt Zou (Unsplash) — escadaria com balaustrada de pedra entalhada em luz dourada — capa clássica
+- hiperidrose-quando-o-suor-atrapalha-a-rotina | stock_unsplash_52DpOKn8-kg | David Monje (Unsplash) — fonte de pedra com água ao sol dourado — capa clássica
