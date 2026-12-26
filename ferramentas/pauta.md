@@ -60,6 +60,7 @@
 - 📍 Acne no corpo no verão de São José dos Campos: costas e colo (publicado em 2026-12-24)
 - Por que escolher uma dermatologista com RQE (publicado em 2026-12-25)
 - Queimadura de sol: o que fazer nas primeiras horas (publicado em 2026-12-25)
+- 📍 Volta à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias (publicado em 2026-12-26)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -113,7 +114,7 @@
 49. ~~📍 Calor, suor e acne no corpo: costas e colo no verão de São José dos Campos — Acne~~ ✅ publicado em 2026-12-24
 50. Pescoço e colo: os primeiros sinais de envelhecimento e como cuidar — Envelhecer bem
 51. Vitamina C no rosto: para que serve e como usar — Cuidados diários
-52. 📍 Volta às aulas e à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias — Cuidados diários
+52. ~~📍 Volta às aulas e à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias — Cuidados diários~~ ✅ publicado em 2026-12-26
 53. Dermatite seborreica: caspa, vermelhidão e coceira no rosto — Saúde da pele
 54. Harmonia facial: quando menos é mais (Método Essência®) — Análise facial
 55. 📍 Outono no Vale do Paraíba: o momento certo para tratar as manchas do verão — Manchas
