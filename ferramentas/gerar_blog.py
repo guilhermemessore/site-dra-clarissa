@@ -8,7 +8,7 @@ Cada post em posts.json:
   {"slug","titulo","descricao","data":"AAAA-MM-DD","categoria","imagem":"clarissa-xxx.jpg",
    "leitura_min", "palavras_chave":[...], "corpo_html", "faq":[{"p","r"}]}
 """
-import json, sys, os, html, datetime
+import json, sys, os, re, html, datetime
 
 SITE = "https://www.draclarissacaramez.com"
 WHATS = "https://wa.me/5521971431271?text=Ol%C3%A1%2C%20Dra.%20Clarissa%21%20Li%20um%20artigo%20do%20blog%20e%20gostaria%20de%20agendar%20uma%20consulta."
@@ -191,6 +191,35 @@ def head(titulo, descricao, url, imagem, extra_ld, prefix, tipo="article"):
 </head><body>'''
 
 
+PAGINA_SJC = "../dermatologista-sao-jose-dos-campos/"
+
+# Bloco fixo no fim de todo post: leva o leitor (e o Google) às páginas de serviço.
+CONHECA = f'''<aside class="destaque">
+<p style="margin:0 0 10px"><strong>Para continuar o cuidado</strong></p>
+<p style="margin:0 0 8px"><a href="{PAGINA_SJC}" style="text-decoration:underline">Dermatologista em São José dos Campos</a>: atendimento a partir de fevereiro de 2027, com lista de espera aberta.</p>
+<p style="margin:0"><a href="../analise-facial/" style="text-decoration:underline">Análise facial com dermatologista (Método Essência®)</a>: online, de qualquer cidade, ou presencial no Rio de Janeiro.</p>
+</aside>'''
+
+
+def corrigir_links(corpo, slugs, origem):
+    """Garante links internos válidos: põe o .html que faltar nos links entre posts,
+    manda a "lista de espera" para a página de São José dos Campos e para a geração
+    se algum link apontar para um post que não existe."""
+    def troca(m):
+        href, texto = m.group(2), m.group(4)
+        if re.match(r"(https?:|mailto:|tel:|#|\.\./|\./|/)", href):
+            if href == "../#agendar" and "lista de espera" in texto:
+                href = PAGINA_SJC
+        else:
+            slug, _, ancora = href.partition("#")
+            slug = slug.removesuffix(".html")
+            if slug not in slugs:
+                raise SystemExit(f"Link quebrado em {origem}: {href} (não existe post com esse slug)")
+            href = f"{slug}.html" + (f"#{ancora}" if ancora else "")
+        return m.group(1) + href + m.group(3) + texto + "</a>"
+    return re.sub(r'(<a\b[^>]*?href=")([^"]*)("[^>]*>)(.*?)</a>', troca, corpo, flags=re.S)
+
+
 def pagina_post(p, todos):
     url = f"{SITE}/blog/{p['slug']}.html"
     ld = [{
@@ -226,8 +255,9 @@ def pagina_post(p, todos):
 {SELO}
 </header>
 <img class="capa" src="../img/{p["imagem"]}" alt="{e(p.get("imagem_alt","Dra. Clarissa Caramez, dermatologista"))}" width="1464" height="823" fetchpriority="high">
-<div class="corpo">{p["corpo_html"]}</div>
+<div class="corpo">{corrigir_links(p["corpo_html"], {o["slug"] for o in todos}, p["slug"])}</div>
 {faq}
+{CONHECA}
 <aside class="autora">
 <img src="../img/clarissa-retrato.jpg" alt="Dra. Clarissa Caramez" loading="lazy">
 <div><span class="tag">Quem escreve</span><h3>Dra. Clarissa Caramez</h3>
