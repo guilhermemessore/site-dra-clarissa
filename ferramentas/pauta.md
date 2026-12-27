@@ -63,6 +63,7 @@
 - Queimadura de sol: o que fazer nas primeiras horas (publicado em 2026-12-25)
 - 📍 Volta à rotina em Taubaté e Jacareí: como reorganizar o skincare depois das férias (publicado em 2026-12-26)
 - Hiperidrose: quando o suor atrapalha a rotina (publicado em 2026-12-26)
+- Peeling químico: tipos, indicações e cuidados (publicado em 2026-12-27)
 
 ## Próximos temas (em ordem — 📍 = post com gancho regional; ajuste à estação do ano)
 1. ~~Melasma tem cura? O que realmente ajuda a controlar as manchas no verão — Manchas~~ ✅ publicado em 2026-12-02
@@ -111,7 +112,7 @@
 44. ~~Hiperidrose: quando o suor atrapalha a rotina — Doenças da pele~~ ✅ publicado em 2026-12-26
 45. ~~📍 Cabelo no verão: sol, mar e piscina entre o Vale e o litoral — Cabelos~~ ✅ publicado em 2026-12-21
 46. ~~📍 Picadas de insetos e borrachudos no Litoral Norte: como aliviar e quando preocupar — Cuidados diários~~ ✅ publicado em 2026-12-23
-47. Peeling químico: tipos, indicações e cuidados — Estética
+47. ~~Peeling químico: tipos, indicações e cuidados — Estética~~ ✅ publicado em 2026-12-27
 48. Melasma na gravidez: o que pode e o que evitar — Pele da mulher
 49. ~~📍 Calor, suor e acne no corpo: costas e colo no verão de São José dos Campos — Acne~~ ✅ publicado em 2026-12-24
 50. Pescoço e colo: os primeiros sinais de envelhecimento e como cuidar — Envelhecer bem
