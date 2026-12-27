@@ -59,3 +59,4 @@ Capas clássicas e transcendentes: esculturas de mármore, pinturas clássicas e
 - volta-a-rotina-em-taubate-e-jacarei-skincare-depois-das-ferias | stock_unsplash_861qyu-9FuE | Coralt Zou (Unsplash) — escadaria com balaustrada de pedra entalhada em luz dourada — capa clássica
 - hiperidrose-quando-o-suor-atrapalha-a-rotina | stock_unsplash_52DpOKn8-kg | David Monje (Unsplash) — fonte de pedra com água ao sol dourado — capa clássica
 - peeling-quimico-tipos-indicacoes-e-cuidados | stock_unsplash_WoKd7cowhGA | Khristian Ortiz (Unsplash) — escultura de mármore com véu translúcido, rosto erguido, luz dourada — capa clássica
+- vitamina-c-no-rosto-no-verao-de-sao-jose-dos-campos | stock_unsplash_tayHIzpgc9U | Moritz Kindler (Unsplash) — arcadas e colunas coríntias com raios de sol dourado — capa clássica
